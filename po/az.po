@@ -2,983 +2,2129 @@
 # Copyright (C) 2003 Mətin Əmirov
 # This file is distributed under the same license as the gucharmap package.
 # Mətin Əmirov <metin@karegen.com>, 2003, 2004.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gucharmap.HEAD\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2004-03-05 15:18+0100\n"
-"PO-Revision-Date: 2004-02-14 15:24+0200\n"
-"Last-Translator: Mətin Əmirov <metin@karegen.com>\n"
-"Language-Team: Azerbaijani Turkish <translation-team-az@lists.sourceforge.net>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gucharmap/issues/\n"
+"POT-Creation-Date: 2024-10-16 19:07+0000\n"
+"PO-Revision-Date: 2026-12-26 19:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.0.2\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: gucharmap.desktop.in.h:1 gucharmap/gucharmap-window.c:324
-#: gucharmap/gucharmap-window.c:856
+#. VERSION=@VERSION@
+#: data/gucharmap.desktop.in.in:3 data/gucharmap.metainfo.xml.in:35 gucharmap/gucharmap-window.c:768 gucharmap/main.c:333
 msgid "Character Map"
-msgstr "Hərf Xəritəsi"
+msgstr "Simvol xəritəsi"
 
-#: gucharmap.desktop.in.h:2
+#: data/gucharmap.desktop.in.in:4 data/gucharmap.metainfo.xml.in:36
 msgid "Insert special characters into documents"
-msgstr "Sənədlərə xüsusi hərfləri daxil edin"
+msgstr "Sənədlərə xüsusi simvollar daxil edin"
 
-#: gucharmap/gucharmap-charmap.c:250
-msgid "Canonical decomposition:"
-msgstr "Kanonik dağılma:"
+#: data/gucharmap.desktop.in.in:5
+msgid "font;unicode;"
+msgstr "şrift;simvol;font;unicode;"
 
-#: gucharmap/gucharmap-charmap.c:290 gucharmap/gucharmap-table.c:294
-msgid "[not a printable character]"
-msgstr "[çap edilə biən hərf deyil]"
+#: data/gucharmap.metainfo.xml.in:32 data/gucharmap.metainfo.xml.in:69
+msgid "gucharmap.desktop"
+msgstr "gucharmap.desktop"
 
-#: gucharmap/gucharmap-charmap.c:304
-msgid "General Character Properties"
-msgstr "Ümumi Hərf Xassələri"
+#: data/gucharmap.metainfo.xml.in:33
+msgid "GPL-3.0+ or GFDL-1.3-only"
+msgstr "GPL-3.0+ or GFDL-1.3-only"
 
-#. character category
-#: gucharmap/gucharmap-charmap.c:307
-msgid "Unicode category:"
-msgstr "Yunikod kateqoriyası:"
+#: data/gucharmap.metainfo.xml.in:34
+msgid "GPL-3.0+"
+msgstr "GPL-3.0+"
 
-#: gucharmap/gucharmap-charmap.c:313
-msgid "Various Useful Representations"
-msgstr "Müxtə'lif Faydalı İfadələr"
+#: data/gucharmap.metainfo.xml.in:38
+msgid "GNOME Character Map is a Unicode character map program, part of GNOME desktop. This program allows characters to be displayed by unicode block or script type. It includes brief descriptions of related characters and occasionally meanings of the character in question."
+msgstr "GNOME Simvol xəritəsi GNOME iş masasının bir hissəsi olan Unicode simvol xəritəsi proqramıdır. Bu proqram simvolları Unicode bloku və ya yazı növü üzrə göstərməyə imkan verir. O, əlaqəli simvolların qısa təsvirlərini və bəzən simvolun mənalarını da göstərir."
 
-#: gucharmap/gucharmap-charmap.c:322
-msgid "UTF-8:"
-msgstr "UTF-8:"
+#: data/gucharmap.metainfo.xml.in:44
+msgid "Gucharmap can also be used to input or enter characters (by copy and paste). The search functionality allows the use of several search methods, including by unicode name or code point of the character."
+msgstr "Gucharmap simvolları daxil etmək üçün də istifadə oluna bilər (kopyalayıb yapışdırmaqla). Axtarış simvolun Unicode adı və ya kod nöqtəsi daxil olmaqla bir neçə üsulla aparıla bilər."
 
-#: gucharmap/gucharmap-charmap.c:330
-msgid "Octal escaped UTF-8:"
-msgstr "Səkizli UTF-8:"
+#: data/gucharmap.metainfo.xml.in:52
+msgid "https://gitlab.gnome.org/GNOME/gucharmap/-/raw/master/data/gucharmap-1.png"
+msgstr "https://gitlab.gnome.org/GNOME/gucharmap/-/raw/master/data/gucharmap-1.png"
 
-#: gucharmap/gucharmap-charmap.c:336
-msgid "Decimal entity reference:"
-msgstr "Onluq varlıq asıllılığı:"
+#: data/gucharmap.metainfo.xml.in:55
+msgid "https://gitlab.gnome.org/GNOME/gucharmap/-/raw/master/data/gucharmap-2.png"
+msgstr "https://gitlab.gnome.org/GNOME/gucharmap/-/raw/master/data/gucharmap-2.png"
 
-#: gucharmap/gucharmap-charmap.c:342
-msgid "Annotations and Cross References"
-msgstr "Annotasiyalar və Çarpaz Asıllılıqlar"
+#: data/gucharmap.metainfo.xml.in:59
+msgid "ModernToolkit"
+msgstr "ModernToolkit"
 
-#: gucharmap/gucharmap-charmap.c:349
-msgid "Alias names:"
-msgstr "Alias adları:"
+#: data/gucharmap.metainfo.xml.in:60
+msgid "UserDocs"
+msgstr "UserDocs"
 
-#: gucharmap/gucharmap-charmap.c:358
-msgid "Notes:"
-msgstr "Qeydlər:"
+#: data/gucharmap.metainfo.xml.in:62
+msgid "https://wiki.gnome.org/Apps/Gucharmap"
+msgstr "https://wiki.gnome.org/Apps/Gucharmap"
 
-#: gucharmap/gucharmap-charmap.c:367
-msgid "See also:"
-msgstr "Həmçinin bax:"
+#: data/gucharmap.metainfo.xml.in:63
+msgid "https://gitlab.gnome.org/GNOME/gucharmap/-/issues"
+msgstr "https://gitlab.gnome.org/GNOME/gucharmap/-/issues"
 
-#: gucharmap/gucharmap-charmap.c:376
-msgid "Approximate equivalents:"
-msgstr "Yaxın Ekvivalentlər:"
+#: data/gucharmap.metainfo.xml.in:64
+msgid "https://help.gnome.org/users/gucharmap/stable/"
+msgstr "https://help.gnome.org/users/gucharmap/stable/"
 
-#: gucharmap/gucharmap-charmap.c:385
-msgid "Equivalents:"
-msgstr "Ekvivalentlər:"
+#: data/gucharmap.metainfo.xml.in:65
+msgid "https://l10n.gnome.org/module/gucharmap/"
+msgstr "https://l10n.gnome.org/module/gucharmap/"
 
-#: gucharmap/gucharmap-charmap.c:400
-msgid "CJK Ideograph Information"
-msgstr "CJK Ideograph Mə'lumatı"
+#: data/gucharmap.metainfo.xml.in:66
+msgid "https://gitlab.gnome.org/GNOME/gucharmap"
+msgstr "https://gitlab.gnome.org/GNOME/gucharmap"
 
-#: gucharmap/gucharmap-charmap.c:405
-msgid "Definition in English:"
-msgstr "İngilis Dilindəki Tə'yin:"
+#: data/gucharmap.metainfo.xml.in:67
+msgid "GNOME"
+msgstr "GNOME"
 
-#: gucharmap/gucharmap-charmap.c:410
-msgid "Mandarin Pronunciation:"
-msgstr "Mandarin Tələffüzü:"
+#: data/gucharmap.metainfo.xml.in:68
+msgid "gucharmap"
+msgstr "gucharmap"
 
-#: gucharmap/gucharmap-charmap.c:415
-msgid "Japanese On Pronunciation:"
-msgstr "Yapon On Tələffüzü:"
-
-#: gucharmap/gucharmap-charmap.c:420
-msgid "Japanese Kun Pronunciation:"
-msgstr "Yapon Kun Tələffüzü:"
-
-#: gucharmap/gucharmap-charmap.c:425
-msgid "Tang Pronunciation:"
-msgstr "Tang Tələffüzü:"
-
-#: gucharmap/gucharmap-charmap.c:430
-msgid "Korean Pronunciation:"
-msgstr "Koreya Tələffüzü:"
-
-#: gucharmap/gucharmap-charmap.c:730
-msgid "Characte_r Table"
-msgstr "Hə_rf Cədvəli"
-
-#: gucharmap/gucharmap-charmap.c:733
-msgid "Character _Details"
-msgstr "Hərf _Təfərruatları"
-
-#: gucharmap/gucharmap-mini-fontsel.c:203
-msgid "Font"
-msgstr "Yazı Növü"
-
-#: gucharmap/gucharmap-mini-fontsel.c:210
-msgid "Font Family"
-msgstr "Yazı Növü Ailəsi"
-
-#: gucharmap/gucharmap-mini-fontsel.c:230
-msgid "Font Size"
-msgstr "Yazı Növü Böyüklüyü"
-
-#. Unicode assigns "Common" as the script name for any character not
-#. * specifically listed in Scripts.txt
-#: gucharmap/gucharmap-script-codepoint-list.c:458
-#: gucharmap/unicode-scripts.h:20
-msgid "Common"
-msgstr "Ümumi"
-
-#: gucharmap/gucharmap-table.c:1521
-msgid "Unknown character, unable to identify."
-msgstr "Namə'lum hərf, tanına bilmədi"
-
-#: gucharmap/gucharmap-table.c:1523 gucharmap/gucharmap-search-dialog.c:465
-msgid "Not found."
-msgstr "Tapıla bilmədi."
-
-#: gucharmap/gucharmap-table.c:1526
-msgid "Character found."
-msgstr "Hərf tapıldı."
-
-#: gucharmap/gucharmap-table.c:1590
-msgid "Character Table"
-msgstr "Hərf Cədvəli"
-
-#: gucharmap/gucharmap-unicode-info.c:94
-msgid "<Non Private Use High Surrogate>"
-msgstr "<Şəxsi Olmayan İstifadə Yüksək Surrogate>"
-
-#: gucharmap/gucharmap-unicode-info.c:96
-msgid "<Private Use High Surrogate>"
-msgstr "<Şəxsi İstifadə Yüksək Surrogate>"
-
-#: gucharmap/gucharmap-unicode-info.c:98
-msgid "<Low Surrogate>"
-msgstr "<Alçaq Surrogate>"
-
-#: gucharmap/gucharmap-unicode-info.c:100
-msgid "<Private Use>"
-msgstr "<Şəxsi İstifadə>"
-
-#: gucharmap/gucharmap-unicode-info.c:102
-msgid "<Plane 15 Private Use>"
-msgstr "<Düz 15 Şəxsi İstifadə>"
-
-#: gucharmap/gucharmap-unicode-info.c:104
-msgid "<Plane 16 Private Use>"
-msgstr "<Düz 16 Şəxsi İstifadə>"
-
-#: gucharmap/gucharmap-unicode-info.c:109
-msgid "<not assigned>"
-msgstr "<tə'yin edilməyib>"
-
-#: gucharmap/gucharmap-unicode-info.c:120
-msgid "Other, Control"
-msgstr "Başqa, İdarə"
-
-#: gucharmap/gucharmap-unicode-info.c:121
-msgid "Other, Format"
-msgstr "Başqa, Şəkil"
-
-#: gucharmap/gucharmap-unicode-info.c:122
-msgid "Other, Not Assigned"
-msgstr "Başqa, Tə'yin Edilməyib"
-
-#: gucharmap/gucharmap-unicode-info.c:123
-msgid "Other, Private Use"
-msgstr "Başqa, Xüsusi İstifadə"
-
-#: gucharmap/gucharmap-unicode-info.c:124
-msgid "Other, Surrogate"
-msgstr "Başqa, Surrogate"
-
-#: gucharmap/gucharmap-unicode-info.c:125
-msgid "Letter, Lowercase"
-msgstr "Hərf, Kiçik"
-
-#: gucharmap/gucharmap-unicode-info.c:126
-msgid "Letter, Modifier"
-msgstr "Hərf, Modifier"
-
-#: gucharmap/gucharmap-unicode-info.c:127
-msgid "Letter, Other"
-msgstr "Hərf, Başqa"
-
-#: gucharmap/gucharmap-unicode-info.c:128
-msgid "Letter, Titlecase"
-msgstr "Hərf, Başlıq"
-
-#: gucharmap/gucharmap-unicode-info.c:129
-msgid "Letter, Uppercase"
-msgstr "Hərf, Böyük"
-
-#: gucharmap/gucharmap-unicode-info.c:130
-msgid "Mark, Spacing Combining"
-msgstr "İşarə, Boşluq Birləşdirilməsi"
-
-#: gucharmap/gucharmap-unicode-info.c:131
-msgid "Mark, Enclosing"
-msgstr "İşarə, Əlavə etmə"
-
-#: gucharmap/gucharmap-unicode-info.c:132
-msgid "Mark, Non-Spacing"
-msgstr "İşarə, Boşluqsuz"
-
-#: gucharmap/gucharmap-unicode-info.c:133
-msgid "Number, Decimal Digit"
-msgstr "Ədəd, Onluq Rəqəm"
-
-#: gucharmap/gucharmap-unicode-info.c:134
-msgid "Number, Letter"
-msgstr "Ədəd, Hərf"
-
-#: gucharmap/gucharmap-unicode-info.c:135
-msgid "Number, Other"
-msgstr "Ədəd, Başqa"
-
-#: gucharmap/gucharmap-unicode-info.c:136
-msgid "Punctuation, Connector"
-msgstr "Punktuasiya, Birləşdirici"
-
-#: gucharmap/gucharmap-unicode-info.c:137
-msgid "Punctuation, Dash"
-msgstr "Punktuasiya, Tire"
-
-#: gucharmap/gucharmap-unicode-info.c:138
-msgid "Punctuation, Close"
-msgstr "Punktuasiya, Bağla"
-
-#: gucharmap/gucharmap-unicode-info.c:139
-msgid "Punctuation, Final Quote"
-msgstr "Punktuasiya, Son Söz"
-
-#: gucharmap/gucharmap-unicode-info.c:140
-msgid "Punctuation, Initial Quote"
-msgstr "Punktuasiya, İlk Söz"
-
-#: gucharmap/gucharmap-unicode-info.c:141
-msgid "Punctuation, Other"
-msgstr "Punktuasiya, Başqa"
-
-#: gucharmap/gucharmap-unicode-info.c:142
-msgid "Punctuation, Open"
-msgstr "Punktuasiya, Aç"
-
-#: gucharmap/gucharmap-unicode-info.c:143
-msgid "Symbol, Currency"
-msgstr "Simvol, Pul Dövriyyəsi"
-
-#: gucharmap/gucharmap-unicode-info.c:144
-msgid "Symbol, Modifier"
-msgstr "Simvol, Dəyişdirici"
-
-#: gucharmap/gucharmap-unicode-info.c:145
-msgid "Symbol, Math"
-msgstr "Simvol, Riyaziyyat"
-
-#: gucharmap/gucharmap-unicode-info.c:146
-msgid "Symbol, Other"
-msgstr "Simvol, Başqa"
-
-#: gucharmap/gucharmap-unicode-info.c:147
-msgid "Separator, Line"
-msgstr "Arırıcı, Sətir"
-
-#: gucharmap/gucharmap-unicode-info.c:148
-msgid "Separator, Paragraph"
-msgstr "Arırıcı, Paraqraf"
-
-#: gucharmap/gucharmap-unicode-info.c:149
-msgid "Separator, Space"
-msgstr "Arırıcı, Boşluq"
-
-#: gucharmap/gucharmap-window.c:189
-msgid "Searching..."
-msgstr "Axtarılır..."
-
-#: gucharmap/gucharmap-window.c:319
-msgid "translator-credits"
-msgstr ""
-"Mətin Əmirov <metin@karegen.com>\n"
-"\n"
-"Tərcümə işləri üzrə yazışma siyahısı ünvanımız:\n"
-"<translation-team-az@lists.sourceforge.net>"
-
-#: gucharmap/gucharmap-window.c:420 gucharmap/gucharmap-window.c:602
-msgid "Next Script"
-msgstr "Sonrakı Skript"
-
-#: gucharmap/gucharmap-window.c:421 gucharmap/gucharmap-window.c:603
-msgid "Previous Script"
-msgstr "Əvvəlki Skript"
-
-#: gucharmap/gucharmap-window.c:433 gucharmap/gucharmap-window.c:607
-msgid "Next Block"
-msgstr "Sonrakı Blok"
-
-#: gucharmap/gucharmap-window.c:434 gucharmap/gucharmap-window.c:608
-msgid "Previous Block"
-msgstr "Əvvəlki Blok"
-
-#: gucharmap/gucharmap-window.c:469
-msgid "_File"
-msgstr "_Fayl"
-
-#: gucharmap/gucharmap-window.c:471
-msgid "_View"
-msgstr "_Görünüş"
-
-#: gucharmap/gucharmap-window.c:473
-msgid "_Search"
-msgstr "_Axtar"
-
-#: gucharmap/gucharmap-window.c:475
-msgid "_Go"
-msgstr "_Get"
-
-#: gucharmap/gucharmap-window.c:494
-msgid "By _Script"
-msgstr "_Skriptə Görə"
-
-#: gucharmap/gucharmap-window.c:500
-msgid "By _Unicode Block"
-msgstr "_Yunikod Blokuna Görə"
-
-#: gucharmap/gucharmap-window.c:508
-msgid "Snap Columns to Power of Two"
-msgstr "Sütunları İkinin Gücünə dəyişdir"
-
-#. ctrl-+
-#: gucharmap/gucharmap-window.c:516
-msgid "Zoom _In"
-msgstr "_Yaxınlaşdır"
-
-#. ctrl--
-#: gucharmap/gucharmap-window.c:526
-msgid "Zoom _Out"
-msgstr "_Uzaqlaşdır"
-
-#. ctrl-=
-#: gucharmap/gucharmap-window.c:536
-msgid "_Normal Size"
-msgstr "_Normal Böyüklük"
-
-#: gucharmap/gucharmap-window.c:550
-msgid "_Find..."
-msgstr "_Tap..."
-
-#: gucharmap/gucharmap-window.c:558
-msgid "Find _Next"
-msgstr "_Sonrakını Tap"
-
-#: gucharmap/gucharmap-window.c:567
-msgid "Find _Previous"
-msgstr "Ə_vvəlkini Tap"
-
-#: gucharmap/gucharmap-window.c:584
-msgid "_Next Character"
-msgstr "_Sonrakı Hərf"
-
-#: gucharmap/gucharmap-window.c:590
-msgid "_Previous Character"
-msgstr "Ə_vvəlki Hərf"
-
-#. make the help menu
-#: gucharmap/gucharmap-window.c:631
-msgid "_Help"
-msgstr "_Yardım"
-
-#: gucharmap/gucharmap-window.c:714
-msgid "_Text to copy:"
-msgstr "Köçürüləcək mə_tn:"
-
-#: gucharmap/gucharmap-window.c:735
-msgid "Copy to the clipboard."
-msgstr "Ara yaddaşa köçür."
-
-#: gucharmap/main.c:39
-msgid "Font to start with; ex: 'Serif 27'"
-msgstr "Bu yazı növüylə başla; məs: 'Serif 27'"
-
-#: gucharmap/unicode-blocks.h:18
-msgid "Basic Latin"
-msgstr "Əsas Latın"
-
-#: gucharmap/unicode-blocks.h:19
-msgid "Latin-1 Supplement"
-msgstr "Latın-1 Əlavəsi"
-
-#: gucharmap/unicode-blocks.h:20
-msgid "Latin Extended-A"
-msgstr "Latın Uzadılmış-A"
-
-#: gucharmap/unicode-blocks.h:21
-msgid "Latin Extended-B"
-msgstr "Latın Uzadılmış-B"
-
-#: gucharmap/unicode-blocks.h:22
-msgid "IPA Extensions"
-msgstr "IPA Uzantıları"
-
-#: gucharmap/unicode-blocks.h:23
-msgid "Spacing Modifier Letters"
-msgstr "Boşluq Dəyişdirici Hərflər"
-
-#: gucharmap/unicode-blocks.h:24
-msgid "Combining Diacritical Marks"
-msgstr "Birləşdirici Diakritik İşarələr"
-
-#: gucharmap/unicode-blocks.h:25
-msgid "Greek and Coptic"
-msgstr "Yunan dili və Coptic"
-
-#: gucharmap/unicode-blocks.h:26 gucharmap/unicode-scripts.h:22
-msgid "Cyrillic"
-msgstr "Kiril"
-
-#: gucharmap/unicode-blocks.h:27
-msgid "Cyrillic Supplementary"
-msgstr "Əlavə Edilmiş Kiril"
-
-#: gucharmap/unicode-blocks.h:28 gucharmap/unicode-scripts.h:13
-msgid "Armenian"
-msgstr "Ermənicə"
-
-#: gucharmap/unicode-blocks.h:29 gucharmap/unicode-scripts.h:34
-msgid "Hebrew"
-msgstr "Yəhudicə"
-
-#: gucharmap/unicode-blocks.h:30 gucharmap/unicode-scripts.h:12
-msgid "Arabic"
-msgstr "Ərəbcə"
-
-#: gucharmap/unicode-blocks.h:31 gucharmap/unicode-scripts.h:54
-msgid "Syriac"
-msgstr "Syriakca"
-
-#: gucharmap/unicode-blocks.h:32 gucharmap/unicode-scripts.h:60
-msgid "Thaana"
-msgstr "Thaanaca"
-
-#: gucharmap/unicode-blocks.h:33 gucharmap/unicode-scripts.h:24
-msgid "Devanagari"
-msgstr "Devanaqaricə"
-
-#: gucharmap/unicode-blocks.h:34 gucharmap/unicode-scripts.h:14
-msgid "Bengali"
-msgstr "Benqalca"
-
-#: gucharmap/unicode-blocks.h:35 gucharmap/unicode-scripts.h:30
-msgid "Gurmukhi"
-msgstr "Gurmukhicə"
-
-#: gucharmap/unicode-blocks.h:36 gucharmap/unicode-scripts.h:29
-msgid "Gujarati"
-msgstr "Gujaraticə"
-
-#: gucharmap/unicode-blocks.h:37 gucharmap/unicode-scripts.h:49
-msgid "Oriya"
-msgstr "Oriyaca"
-
-#: gucharmap/unicode-blocks.h:38 gucharmap/unicode-scripts.h:58
-msgid "Tamil"
-msgstr "Tamil dili"
-
-#: gucharmap/unicode-blocks.h:39 gucharmap/unicode-scripts.h:59
-msgid "Telugu"
-msgstr "Teluguca"
-
-#: gucharmap/unicode-blocks.h:40 gucharmap/unicode-scripts.h:37
-msgid "Kannada"
-msgstr "Kannadaca"
-
-#: gucharmap/unicode-blocks.h:41 gucharmap/unicode-scripts.h:44
-msgid "Malayalam"
-msgstr "Malayalamca"
-
-#: gucharmap/unicode-blocks.h:42 gucharmap/unicode-scripts.h:53
-msgid "Sinhala"
-msgstr "Sinhalaca"
-
-#: gucharmap/unicode-blocks.h:43 gucharmap/unicode-scripts.h:61
-msgid "Thai"
-msgstr "Tayca"
-
-#: gucharmap/unicode-blocks.h:44 gucharmap/unicode-scripts.h:40
-msgid "Lao"
-msgstr "Laoca"
-
-#: gucharmap/unicode-blocks.h:45 gucharmap/unicode-scripts.h:62
-msgid "Tibetan"
-msgstr "Tibetcə"
-
-#: gucharmap/unicode-blocks.h:46 gucharmap/unicode-scripts.h:46
-msgid "Myanmar"
-msgstr "Myanmarca"
-
-#: gucharmap/unicode-blocks.h:47 gucharmap/unicode-scripts.h:26
-msgid "Georgian"
-msgstr "Gürcücə"
-
-#: gucharmap/unicode-blocks.h:48
-msgid "Hangul Jamo"
-msgstr "Hangul Jamoca"
-
-#: gucharmap/unicode-blocks.h:49 gucharmap/unicode-scripts.h:25
-msgid "Ethiopic"
-msgstr "Efiopiyaca"
-
-#: gucharmap/unicode-blocks.h:50 gucharmap/unicode-scripts.h:19
-msgid "Cherokee"
-msgstr "Cherokee"
-
-#: gucharmap/unicode-blocks.h:51
-msgid "Unified Canadian Aboriginal Syllabics"
-msgstr "Kanada Aborijenləri Həcələndirməsi"
-
-#: gucharmap/unicode-blocks.h:52 gucharmap/unicode-scripts.h:47
-msgid "Ogham"
-msgstr "Ogham"
-
-#: gucharmap/unicode-blocks.h:53 gucharmap/unicode-scripts.h:51
-msgid "Runic"
-msgstr "Runikcə"
-
-#: gucharmap/unicode-blocks.h:54 gucharmap/unicode-scripts.h:55
-msgid "Tagalog"
-msgstr "Tagaloqca"
-
-#: gucharmap/unicode-blocks.h:55 gucharmap/unicode-scripts.h:33
-msgid "Hanunoo"
-msgstr "Hanunooca"
-
-#: gucharmap/unicode-blocks.h:56 gucharmap/unicode-scripts.h:17
-msgid "Buhid"
-msgstr "Buhidcə"
-
-#: gucharmap/unicode-blocks.h:57 gucharmap/unicode-scripts.h:56
-msgid "Tagbanwa"
-msgstr "Taqbanvaca"
-
-#: gucharmap/unicode-blocks.h:58 gucharmap/unicode-scripts.h:39
-msgid "Khmer"
-msgstr "Xmercə"
-
-#: gucharmap/unicode-blocks.h:59 gucharmap/unicode-scripts.h:45
-msgid "Mongolian"
-msgstr "Monqolca"
-
-#: gucharmap/unicode-blocks.h:60 gucharmap/unicode-scripts.h:42
-msgid "Limbu"
-msgstr "Limbuca"
-
-#: gucharmap/unicode-blocks.h:61 gucharmap/unicode-scripts.h:57
-msgid "Tai Le"
-msgstr "Tai Le"
-
-#: gucharmap/unicode-blocks.h:62
-msgid "Khmer Symbols"
-msgstr "Xmer Simvolları"
-
-#: gucharmap/unicode-blocks.h:63
-msgid "Phonetic Extensions"
-msgstr "Fonetik Uzantılar"
-
-#: gucharmap/unicode-blocks.h:64
-msgid "Latin Extended Additional"
-msgstr "Uzadılmış Əlavə Latın"
-
-#: gucharmap/unicode-blocks.h:65
-msgid "Greek Extended"
-msgstr "Uzadılmış Yunanca"
-
-#: gucharmap/unicode-blocks.h:66
-msgid "General Punctuation"
-msgstr "Ümumi Punktuasiya"
-
-#: gucharmap/unicode-blocks.h:67
-msgid "Superscripts and Subscripts"
-msgstr "Superskript və Sabskriptlər"
-
-#: gucharmap/unicode-blocks.h:68
-msgid "Currency Symbols"
-msgstr "Pul Vahidi Simvolu"
-
-#: gucharmap/unicode-blocks.h:69
-msgid "Combining Diacritical Marks for Symbols"
-msgstr "Simvollar Üçün Birləşdirici Diakritikal İşarələr"
-
-#: gucharmap/unicode-blocks.h:70
-msgid "Letterlike Symbols"
-msgstr "Hərfə bənzər Simvollar"
-
-#: gucharmap/unicode-blocks.h:71
-msgid "Number Forms"
-msgstr "Rəqəm Şəkilləri"
-
-#: gucharmap/unicode-blocks.h:72
-msgid "Arrows"
-msgstr "Oxlar"
-
-#: gucharmap/unicode-blocks.h:73
-msgid "Mathematical Operators"
-msgstr "Riyazi Operatorlar"
-
-#: gucharmap/unicode-blocks.h:74
-msgid "Miscellaneous Technical"
-msgstr "Müxtə'lif Texniki"
-
-#: gucharmap/unicode-blocks.h:75
-msgid "Control Pictures"
-msgstr "İdarə Rəsmləri"
-
-#: gucharmap/unicode-blocks.h:76
-msgid "Optical Character Recognition"
-msgstr "Optik Hərf Tanınması (OCR)"
-
-#: gucharmap/unicode-blocks.h:77
-msgid "Enclosed Alphanumerics"
-msgstr "Əlavə Edilmiş Alfanumeriklər"
-
-#: gucharmap/unicode-blocks.h:78
-msgid "Box Drawing"
-msgstr "Qutu Şəkli"
-
-#: gucharmap/unicode-blocks.h:79
-msgid "Block Elements"
-msgstr "Blok Elementləri"
-
-#: gucharmap/unicode-blocks.h:80
-msgid "Geometric Shapes"
-msgstr "Geometrik Formalar"
-
-#: gucharmap/unicode-blocks.h:81
-msgid "Miscellaneous Symbols"
-msgstr "Müxtə'lif Simvollar"
-
-#: gucharmap/unicode-blocks.h:82
-msgid "Dingbats"
-msgstr "Dingbatlar"
-
-#: gucharmap/unicode-blocks.h:83
-msgid "Miscellaneous Mathematical Symbols-A"
-msgstr "Müxtəlif Riyazi Simvollar-A"
-
-#: gucharmap/unicode-blocks.h:84
-msgid "Supplemental Arrows-A"
-msgstr "Əlavə Edilmiş Oxlar-A"
-
-#: gucharmap/unicode-blocks.h:85
-msgid "Braille Patterns"
-msgstr "Braille Nümunələri"
-
-#: gucharmap/unicode-blocks.h:86
-msgid "Supplemental Arrows-B"
-msgstr "Əlavə Edilmiş Oxlar-B"
-
-#: gucharmap/unicode-blocks.h:87
-msgid "Miscellaneous Mathematical Symbols-B"
-msgstr "Müxtəlif Riyazi Simvollar-B"
-
-#: gucharmap/unicode-blocks.h:88
-msgid "Supplemental Mathematical Operators"
-msgstr "Əlavə Edilmiş Riyazi Operatorlar"
-
-#: gucharmap/unicode-blocks.h:89
-msgid "Miscellaneous Symbols and Arrows"
-msgstr "Müxtəlif Simvol və Oxlar"
-
-#: gucharmap/unicode-blocks.h:90
-msgid "CJK Radicals Supplement"
-msgstr "CJK Radikal Əlavələri"
-
-#: gucharmap/unicode-blocks.h:91
-msgid "Kangxi Radicals"
-msgstr "Kangxi Radikalları"
-
-#: gucharmap/unicode-blocks.h:92
-msgid "Ideographic Description Characters"
-msgstr "İdeyoqrafik İzahat Hərfləri"
-
-#: gucharmap/unicode-blocks.h:93
-msgid "CJK Symbols and Punctuation"
-msgstr "CJK Sİmvolları və Punktuasiyası"
-
-#: gucharmap/unicode-blocks.h:94 gucharmap/unicode-scripts.h:35
-msgid "Hiragana"
-msgstr "Hiragana"
-
-#: gucharmap/unicode-blocks.h:95 gucharmap/unicode-scripts.h:38
-msgid "Katakana"
-msgstr "Katakana"
-
-#: gucharmap/unicode-blocks.h:96 gucharmap/unicode-scripts.h:15
-msgid "Bopomofo"
-msgstr "Bopomofo"
-
-#: gucharmap/unicode-blocks.h:97
-msgid "Hangul Compatibility Jamo"
-msgstr "Hangul Uyğunluq Jamo"
-
-#: gucharmap/unicode-blocks.h:98
-msgid "Kanbun"
-msgstr "Kanbun"
-
-#: gucharmap/unicode-blocks.h:99
-msgid "Bopomofo Extended"
-msgstr "Uzadılmış Bopomofo"
-
-#: gucharmap/unicode-blocks.h:100
-msgid "Katakana Phonetic Extensions"
-msgstr "Katakana Fonetik Uzantıları"
-
-#: gucharmap/unicode-blocks.h:101
-msgid "Enclosed CJK Letters and Months"
-msgstr "Əlavə Edilmiş CJK Hərfləri və Aylar"
-
-#: gucharmap/unicode-blocks.h:102
-msgid "CJK Compatibility"
-msgstr "CJK Uyğunluğu"
-
-#: gucharmap/unicode-blocks.h:103
-msgid "CJK Unified Ideographs Extension A"
-msgstr "CJK Ümumi İdeoqraf Əlavələri A"
-
-#: gucharmap/unicode-blocks.h:104
-msgid "Yijing Hexagram Symbols"
-msgstr "Yijing Hexaqram Syimvolları"
-
-#: gucharmap/unicode-blocks.h:105
-msgid "CJK Unified Ideographs"
-msgstr "CJK Ümumi İdeoqrafları"
-
-#: gucharmap/unicode-blocks.h:106
-msgid "Yi Syllables"
-msgstr "Yi Hecaları"
-
-#: gucharmap/unicode-blocks.h:107
-msgid "Yi Radicals"
-msgstr "Yi Radikalları"
-
-#: gucharmap/unicode-blocks.h:108
-msgid "Hangul Syllables"
-msgstr "Hangul Hecaları"
-
-#: gucharmap/unicode-blocks.h:109
-msgid "High Surrogates"
-msgstr "Yüksək Surrogatelər"
-
-#: gucharmap/unicode-blocks.h:110
-msgid "High Private Use Surrogates"
-msgstr "Yüksək Xüsusi İstifadə Surrogateləri"
-
-#: gucharmap/unicode-blocks.h:111
-msgid "Low Surrogates"
-msgstr "Alçaq Surrogatelər"
-
-#: gucharmap/unicode-blocks.h:112
-msgid "Private Use Area"
-msgstr "Xüsusi İstifadə Sahəsi"
-
-#: gucharmap/unicode-blocks.h:113
-msgid "CJK Compatibility Ideographs"
-msgstr "CJK Uyğunluq İdeoqrafları"
-
-#: gucharmap/unicode-blocks.h:114
-msgid "Alphabetic Presentation Forms"
-msgstr "Əlifba Nümayiş Formları"
-
-#: gucharmap/unicode-blocks.h:115
-msgid "Arabic Presentation Forms-A"
-msgstr "Ərəbcə Nümayiş Formları-A"
-
-#: gucharmap/unicode-blocks.h:116
-msgid "Variation Selectors"
-msgstr "Variasiya Seçiciləri"
-
-#: gucharmap/unicode-blocks.h:117
-msgid "Combining Half Marks"
-msgstr "Birləşdirici Yarım İşarələr"
-
-#: gucharmap/unicode-blocks.h:118
-msgid "CJK Compatibility Forms"
-msgstr "CJK Uyğunluq Formları"
-
-#: gucharmap/unicode-blocks.h:119
-msgid "Small Form Variants"
-msgstr "Kiçik Form Variantları"
-
-#: gucharmap/unicode-blocks.h:120
-msgid "Arabic Presentation Forms-B"
-msgstr "Ərəbcə Nümayiş Formları-B"
-
-#: gucharmap/unicode-blocks.h:121
-msgid "Halfwidth and Fullwidth Forms"
-msgstr "Yarım En və Tam En Formlar"
-
-#: gucharmap/unicode-blocks.h:122
-msgid "Specials"
-msgstr "Xüsusi"
-
-#: gucharmap/unicode-blocks.h:123
-msgid "Linear B Syllabary"
-msgstr "Nizami B Syllabary"
-
-#: gucharmap/unicode-blocks.h:124
-msgid "Linear B Ideograms"
-msgstr "Nizami B İdeoqramları"
-
-#: gucharmap/unicode-blocks.h:125
-msgid "Aegean Numbers"
-msgstr "Aegean Ədədləri"
-
-#: gucharmap/unicode-blocks.h:126 gucharmap/unicode-scripts.h:48
-msgid "Old Italic"
-msgstr "Köhnə İtalik"
-
-#: gucharmap/unicode-blocks.h:127 gucharmap/unicode-scripts.h:27
-msgid "Gothic"
-msgstr "Gothic"
-
-#: gucharmap/unicode-blocks.h:128 gucharmap/unicode-scripts.h:63
-msgid "Ugaritic"
-msgstr "Ugaritic"
-
-#: gucharmap/unicode-blocks.h:129 gucharmap/unicode-scripts.h:23
-msgid "Deseret"
-msgstr "Deseret"
-
-#: gucharmap/unicode-blocks.h:130 gucharmap/unicode-scripts.h:52
-msgid "Shavian"
-msgstr "Shavian"
-
-#: gucharmap/unicode-blocks.h:131 gucharmap/unicode-scripts.h:50
-msgid "Osmanya"
-msgstr "Osmanya"
-
-#: gucharmap/unicode-blocks.h:132
-msgid "Cypriot Syllabary"
-msgstr "Cypriot Syllabary"
-
-#: gucharmap/unicode-blocks.h:133
-msgid "Byzantine Musical Symbols"
-msgstr "Vizantiya Musiqi Simvolları"
-
-#: gucharmap/unicode-blocks.h:134
-msgid "Musical Symbols"
-msgstr "Musiqi Simvolları"
-
-#: gucharmap/unicode-blocks.h:135
-msgid "Tai Xuan Jing Symbols"
-msgstr "Tai Xuan Jing Simvolları"
-
-#: gucharmap/unicode-blocks.h:136
-msgid "Mathematical Alphanumeric Symbols"
-msgstr "Riyazi Alfanumerik Simvollar"
-
-#: gucharmap/unicode-blocks.h:137
-msgid "CJK Unified Ideographs Extension B"
-msgstr "CJK Ümumi İdeoqraf Əlavələri B"
-
-#: gucharmap/unicode-blocks.h:138
-msgid "CJK Compatibility Ideographs Supplement"
-msgstr "CJK uyğunluq İdeoqraf Əlavələri"
-
-#: gucharmap/unicode-blocks.h:139
-msgid "Tags"
-msgstr "Taqlar"
-
-#: gucharmap/unicode-blocks.h:140
-msgid "Variation Selectors Supplement"
-msgstr "Variasiya Seçiciləri Əlavələri"
-
-#: gucharmap/unicode-blocks.h:141
-msgid "Supplementary Private Use Area-A"
-msgstr "Əlavə Edilmiş Xüsusi İstifadə Sahəsi-A"
-
-#: gucharmap/unicode-blocks.h:142
-msgid "Supplementary Private Use Area-B"
-msgstr "Əlavə Edilmiş Xüsusi İstifadə Sahəsi-B"
-
-#: gucharmap/unicode-scripts.h:16
-msgid "Braille"
-msgstr "Braille"
-
-#: gucharmap/unicode-scripts.h:18
-msgid "Canadian Aboriginal"
-msgstr "Kanada Aborigencəsi"
-
-#: gucharmap/unicode-scripts.h:21
-msgid "Cypriot"
-msgstr "Kipriot"
-
-#: gucharmap/unicode-scripts.h:28
-msgid "Greek"
-msgstr "Yunan"
-
-#: gucharmap/unicode-scripts.h:31
-msgid "Han"
-msgstr "Han"
-
-#: gucharmap/unicode-scripts.h:32
-msgid "Hangul"
-msgstr "Hangul"
-
-#: gucharmap/unicode-scripts.h:36
-msgid "Inherited"
-msgstr "Inherited"
-
-#: gucharmap/unicode-scripts.h:41
-msgid "Latin"
-msgstr "Latın"
-
-#: gucharmap/unicode-scripts.h:43
-msgid "Linear B"
-msgstr "Nizami B"
-
-#: gucharmap/unicode-scripts.h:64
-msgid "Yi"
-msgstr "Yi"
-
-#: gucharmap/gucharmap-block-chapters.c:61
+#: gucharmap/gucharmap-block-chapters-model.c:80
 msgid "All"
 msgstr "Hamısı"
 
-#: gucharmap/gucharmap-block-chapters.c:79
+#: gucharmap/gucharmap-block-chapters-model.c:194
 msgid "Unicode Block"
-msgstr "Yunikod Bloku"
+msgstr "Unicode bloku"
 
-#: gucharmap/gucharmap-script-chapters.c:76
+#. Translators: this is the name of a korean standard
+#: gucharmap/gucharmap-charmap.c:463
+msgid "KS X 1001"
+msgstr "KS X 1001"
+
+#. Translators: this is the name of a korean standard
+#: gucharmap/gucharmap-charmap.c:479
+msgid "KS X 1002"
+msgstr "KS X 1002"
+
+#: gucharmap/gucharmap-charmap.c:494
+msgid "Korean Education Hanja"
+msgstr "Koreya təhsil hancası"
+
+#: gucharmap/gucharmap-charmap.c:510
+msgid "Korean Hanja for Use in Personal Names"
+msgstr "Şəxs adlarında istifadə olunan Koreya hancası"
+
+#: gucharmap/gucharmap-charmap.c:525
+msgid "later removed at the code point"
+msgstr "sonradan bu kod nöqtəsindən silinib"
+
+#: gucharmap/gucharmap-charmap.c:633
+msgid "Font variant of"
+msgstr "Bunun şrift variantı:"
+
+#: gucharmap/gucharmap-charmap.c:634
+msgid "No-break version of"
+msgstr "Bunun qırılmaz versiyası:"
+
+#: gucharmap/gucharmap-charmap.c:635
+msgid "Initial presentation form of"
+msgstr "Bunun söz əvvəli təqdimat forması:"
+
+#: gucharmap/gucharmap-charmap.c:636
+msgid "Medial presentation form of"
+msgstr "Bunun söz ortası təqdimat forması:"
+
+#: gucharmap/gucharmap-charmap.c:637
+msgid "Final presentation form of"
+msgstr "Bunun söz sonu təqdimat forması:"
+
+#: gucharmap/gucharmap-charmap.c:638
+msgid "Isolated presentation form of"
+msgstr "Bunun ayrıca təqdimat forması:"
+
+#: gucharmap/gucharmap-charmap.c:639
+msgid "Encircled form of"
+msgstr "Bunun dairəyə alınmış forması:"
+
+#: gucharmap/gucharmap-charmap.c:640
+msgid "Superscript form of"
+msgstr "Bunun üst indeks forması:"
+
+#: gucharmap/gucharmap-charmap.c:641
+msgid "Subscript form of"
+msgstr "Bunun alt indeks forması:"
+
+#: gucharmap/gucharmap-charmap.c:642
+msgid "Vertical layout presentation form of"
+msgstr "Bunun şaquli düzülüş təqdimat forması:"
+
+#: gucharmap/gucharmap-charmap.c:643
+msgid "Wide compatibility character of"
+msgstr "Bunun geniş uyğunluq simvolu:"
+
+#: gucharmap/gucharmap-charmap.c:644
+msgid "Narrow compatibility character of"
+msgstr "Bunun dar uyğunluq simvolu:"
+
+#: gucharmap/gucharmap-charmap.c:645
+msgid "Small variant form of"
+msgstr "Bunun kiçik variant forması:"
+
+#: gucharmap/gucharmap-charmap.c:646
+msgid "CJK squared font variant of"
+msgstr "Bunun CJK kvadrat şrift variantı:"
+
+#: gucharmap/gucharmap-charmap.c:647
+msgid "Vulgar fraction form of"
+msgstr "Bunun adi kəsr forması:"
+
+#: gucharmap/gucharmap-charmap.c:648
+msgid "Unspecified compatibility character of"
+msgstr "Bunun müəyyən edilməmiş uyğunluq simvolu:"
+
+#: gucharmap/gucharmap-charmap.c:868
+msgid "Compatibility decomposition:"
+msgstr "Uyğunluq ayrılışı:"
+
+#: gucharmap/gucharmap-charmap.c:869
+msgid "Canonical decomposition:"
+msgstr "Kanonik ayrılış:"
+
+#: gucharmap/gucharmap-charmap.c:911 gucharmap/gucharmap-chartable.c:581
+msgid "[not a printable character]"
+msgstr "[çap oluna bilən simvol deyil]"
+
+#: gucharmap/gucharmap-charmap.c:925
+msgid "General Character Properties"
+msgstr "Simvolun ümumi xüsusiyyətləri"
+
+#: gucharmap/gucharmap-charmap.c:931
+msgid "In Unicode since:"
+msgstr "Unicode-da bu versiyadan:"
+
+#. character category
+#: gucharmap/gucharmap-charmap.c:935
+msgid "Unicode category:"
+msgstr "Unicode kateqoriyası:"
+
+#: gucharmap/gucharmap-charmap.c:946
+msgid "Various Useful Representations"
+msgstr "Müxtəlif faydalı yazılışlar"
+
+#: gucharmap/gucharmap-charmap.c:956
+msgid "UTF-8:"
+msgstr "UTF-8:"
+
+#: gucharmap/gucharmap-charmap.c:964
+msgid "UTF-16:"
+msgstr "UTF-16:"
+
+#: gucharmap/gucharmap-charmap.c:975
+msgid "C octal escaped UTF-8:"
+msgstr "C səkkizlik UTF-8 yazılışı:"
+
+#: gucharmap/gucharmap-charmap.c:985
+msgid "XML decimal entity:"
+msgstr "XML onluq varlığı:"
+
+#: gucharmap/gucharmap-charmap.c:996
+msgid "Annotations and Cross References"
+msgstr "Qeydlər və çarpaz istinadlar"
+
+#: gucharmap/gucharmap-charmap.c:1003
+msgid "Alias names:"
+msgstr "Digər adlar:"
+
+#: gucharmap/gucharmap-charmap.c:1012
+msgid "Notes:"
+msgstr "Qeydlər:"
+
+#: gucharmap/gucharmap-charmap.c:1021
+msgid "See also:"
+msgstr "Həmçinin bax:"
+
+#: gucharmap/gucharmap-charmap.c:1030
+msgid "Approximate equivalents:"
+msgstr "Təxmini ekvivalentlər:"
+
+#: gucharmap/gucharmap-charmap.c:1039
+msgid "Equivalents:"
+msgstr "Ekvivalentlər:"
+
+#: gucharmap/gucharmap-charmap.c:1054
+msgid "CJK Ideograph Information"
+msgstr "CJK ideoqrafı haqqında məlumat"
+
+#: gucharmap/gucharmap-charmap.c:1059
+msgid "Definition in English:"
+msgstr "İngiliscə tərifi:"
+
+#: gucharmap/gucharmap-charmap.c:1064
+msgid "Mandarin Pronunciation:"
+msgstr "Mandarin Tələffüzü:"
+
+#: gucharmap/gucharmap-charmap.c:1069
+msgid "Cantonese Pronunciation:"
+msgstr "Kanton tələffüzü:"
+
+#: gucharmap/gucharmap-charmap.c:1074
+msgid "Japanese On Pronunciation:"
+msgstr "Yapon On Tələffüzü:"
+
+#: gucharmap/gucharmap-charmap.c:1079
+msgid "Japanese Kun Pronunciation:"
+msgstr "Yapon Kun Tələffüzü:"
+
+#: gucharmap/gucharmap-charmap.c:1084
+msgid "Tang Pronunciation:"
+msgstr "Tang Tələffüzü:"
+
+#: gucharmap/gucharmap-charmap.c:1089
+msgid "Korean Pronunciation:"
+msgstr "Koreya Tələffüzü:"
+
+#: gucharmap/gucharmap-charmap.c:1094
+msgid "Vietnamese Pronunciation:"
+msgstr "Vyetnam tələffüzü:"
+
+#: gucharmap/gucharmap-charmap.c:1476
+msgid "Characte_r Table"
+msgstr "_Simvol cədvəli"
+
+#: gucharmap/gucharmap-charmap.c:1523
+msgid "Character _Details"
+msgstr "Simvolun _təfərrüatları"
+
+#: gucharmap/gucharmap-chartable-accessible.c:801
+msgid "Character Table"
+msgstr "Simvol cədvəli"
+
+#: gucharmap/gucharmap-chartable.c:1264
+msgid "Unknown character, unable to identify."
+msgstr "Naməlum simvol, müəyyən etmək mümkün olmadı."
+
+#: gucharmap/gucharmap-chartable.c:1266 gucharmap/gucharmap-search-dialog.c:582
+msgid "Not found."
+msgstr "Tapılmadı."
+
+#: gucharmap/gucharmap-chartable.c:1269
+msgid "Character found."
+msgstr "Simvol tapıldı."
+
+#: gucharmap/gucharmap-menus.ui:28 gucharmap/gucharmap-menus.ui:107
+msgid "By _Script"
+msgstr "_Yazı növünə görə"
+
+#: gucharmap/gucharmap-menus.ui:33 gucharmap/gucharmap-menus.ui:112
+msgid "By _Unicode Block"
+msgstr "_Unicode blokuna görə"
+
+#: gucharmap/gucharmap-menus.ui:40 gucharmap/gucharmap-menus.ui:119
+msgid "Sho_w only glyphs from this font"
+msgstr "_Yalnız bu şriftdəki qlifləri göstər"
+
+#: gucharmap/gucharmap-menus.ui:44 gucharmap/gucharmap-menus.ui:123
+msgid "Snap _Columns to Power of Two"
+msgstr "_Sütunları ikinin qüvvətinə uyğunlaşdır"
+
+#: gucharmap/gucharmap-menus.ui:50 gucharmap/gucharmap-menus.ui:129
+msgid "Zoom _In"
+msgstr "_Yaxınlaşdır"
+
+#: gucharmap/gucharmap-menus.ui:55 gucharmap/gucharmap-menus.ui:134
+msgid "Zoom _Out"
+msgstr "_Uzaqlaşdır"
+
+#: gucharmap/gucharmap-menus.ui:60 gucharmap/gucharmap-menus.ui:139
+msgid "_Normal Size"
+msgstr "_Normal ölçü"
+
+#: gucharmap/gucharmap-menus.ui:67 gucharmap/gucharmap-menus.ui:149
+msgid "_Find"
+msgstr "_Tap"
+
+#: gucharmap/gucharmap-menus.ui:74 gucharmap/gucharmap-menus.ui:182
+msgid "_Help"
+msgstr "_Kömək"
+
+#: gucharmap/gucharmap-menus.ui:79 gucharmap/gucharmap-menus.ui:190
+msgid "_About"
+msgstr "_Haqqında"
+
+#: gucharmap/gucharmap-menus.ui:85
+msgid "_Close Window"
+msgstr "Pəncərəni _bağla"
+
+#: gucharmap/gucharmap-menus.ui:94
+msgid "_File"
+msgstr "_Fayl"
+
+#: gucharmap/gucharmap-menus.ui:97
+msgid "_Close"
+msgstr "_Bağla"
+
+#: gucharmap/gucharmap-menus.ui:104
+msgid "_View"
+msgstr "_Görünüş"
+
+#: gucharmap/gucharmap-menus.ui:146
+msgid "_Search"
+msgstr "_Axtar"
+
+#: gucharmap/gucharmap-menus.ui:154
+msgid "Find _Next"
+msgstr "_Növbətini tap"
+
+#: gucharmap/gucharmap-menus.ui:159
+msgid "Find _Previous"
+msgstr "Ə_vvəlkini tap"
+
+#: gucharmap/gucharmap-menus.ui:166
+msgid "_Go"
+msgstr "_Get"
+
+#: gucharmap/gucharmap-menus.ui:169
+msgid "_Next Character"
+msgstr "_Növbəti simvol"
+
+#: gucharmap/gucharmap-menus.ui:174
+msgid "_Previous Character"
+msgstr "Ə_vvəlki simvol"
+
+#: gucharmap/gucharmap-menus.ui:185
+msgid "_Contents"
+msgstr "_Mündəricat"
+
+#: gucharmap/gucharmap-mini-fontsel.c:333
+msgid "Font"
+msgstr "Şrift"
+
+#: gucharmap/gucharmap-mini-fontsel.c:352
+msgid "Font Family"
+msgstr "Şrift ailəsi"
+
+#: gucharmap/gucharmap-mini-fontsel.c:370
+msgid "Font Size"
+msgstr "Şriftin ölçüsü"
+
+#: gucharmap/gucharmap-script-chapters-model.c:149
 msgid "Script"
-msgstr "Skript"
+msgstr "Yazı növü"
 
-#: gucharmap/gucharmap-search-dialog.c:419
+#. Unicode assigns "Unknown" as the script name for any character not
+#. * specifically listed in Scripts.txt
+#: gucharmap/gucharmap-script-codepoint-list.c:465 gucharmap/unicode-i18n.h:508
+msgid "Unknown"
+msgstr "Naməlum"
+
+#: gucharmap/gucharmap-search-dialog.c:562
 msgid "Information"
-msgstr "Mə'lumat"
+msgstr "Məlumat"
 
 #. follow hig guidelines
-#: gucharmap/gucharmap-search-dialog.c:592
+#: gucharmap/gucharmap-search-dialog.c:732
 msgid "Find"
 msgstr "Tap"
 
-#: gucharmap/gucharmap-search-dialog.c:606
+#: gucharmap/gucharmap-search-dialog.c:745
 msgid "_Previous"
 msgstr "Ə_vvəlki"
 
-#: gucharmap/gucharmap-search-dialog.c:613
+#: gucharmap/gucharmap-search-dialog.c:752
 msgid "_Next"
-msgstr "_Sonrakı"
+msgstr "_Növbəti"
 
-#: gucharmap/gucharmap-search-dialog.c:623
+#: gucharmap/gucharmap-search-dialog.c:768
 msgid "_Search:"
 msgstr "_Axtar:"
+
+#: gucharmap/gucharmap-search-dialog.c:779
+msgid "Match _whole word"
+msgstr "_Bütöv sözə uyğunlaşdır"
+
+#: gucharmap/gucharmap-search-dialog.c:784
+msgid "Search in character _details"
+msgstr "_Simvolun təfərrüatlarında axtar"
+
+#: gucharmap/gucharmap-unicode-info.c:129
+msgid "<Non Private Use High Surrogate>"
+msgstr "<Qeyri-xüsusi istifadə, yuxarı surroqat>"
+
+#: gucharmap/gucharmap-unicode-info.c:131
+msgid "<Private Use High Surrogate>"
+msgstr "<Xüsusi istifadə, yuxarı surroqat>"
+
+#: gucharmap/gucharmap-unicode-info.c:133
+msgid "<Low Surrogate>"
+msgstr "<Aşağı surroqat>"
+
+#: gucharmap/gucharmap-unicode-info.c:135
+msgid "<Private Use>"
+msgstr "<Xüsusi istifadə>"
+
+#: gucharmap/gucharmap-unicode-info.c:137
+msgid "<Plane 15 Private Use>"
+msgstr "<15-ci müstəvi, xüsusi istifadə>"
+
+#: gucharmap/gucharmap-unicode-info.c:139
+msgid "<Plane 16 Private Use>"
+msgstr "<16-cı müstəvi, xüsusi istifadə>"
+
+#: gucharmap/gucharmap-unicode-info.c:144
+msgid "<not assigned>"
+msgstr "<təyin edilməyib>"
+
+#: gucharmap/gucharmap-unicode-info.c:157
+msgid "Other, Control"
+msgstr "Digər, idarəetmə"
+
+#: gucharmap/gucharmap-unicode-info.c:158
+msgid "Other, Format"
+msgstr "Digər, format"
+
+#: gucharmap/gucharmap-unicode-info.c:159
+msgid "Other, Not Assigned"
+msgstr "Digər, təyin edilməyib"
+
+#: gucharmap/gucharmap-unicode-info.c:160
+msgid "Other, Private Use"
+msgstr "Digər, xüsusi istifadə"
+
+#: gucharmap/gucharmap-unicode-info.c:161
+msgid "Other, Surrogate"
+msgstr "Digər, surroqat"
+
+#: gucharmap/gucharmap-unicode-info.c:162
+msgid "Letter, Lowercase"
+msgstr "Hərf, kiçik"
+
+#: gucharmap/gucharmap-unicode-info.c:163
+msgid "Letter, Modifier"
+msgstr "Hərf, dəyişdirici"
+
+#: gucharmap/gucharmap-unicode-info.c:164
+msgid "Letter, Other"
+msgstr "Hərf, digər"
+
+#: gucharmap/gucharmap-unicode-info.c:165
+msgid "Letter, Titlecase"
+msgstr "Hərf, başlıq registri"
+
+#: gucharmap/gucharmap-unicode-info.c:166
+msgid "Letter, Uppercase"
+msgstr "Hərf, böyük"
+
+#: gucharmap/gucharmap-unicode-info.c:167
+msgid "Mark, Spacing Combining"
+msgstr "İşarə, yer tutan birləşən"
+
+#: gucharmap/gucharmap-unicode-info.c:168
+msgid "Mark, Enclosing"
+msgstr "İşarə, əhatə edən"
+
+#: gucharmap/gucharmap-unicode-info.c:169
+msgid "Mark, Non-Spacing"
+msgstr "İşarə, yer tutmayan"
+
+#: gucharmap/gucharmap-unicode-info.c:170
+msgid "Number, Decimal Digit"
+msgstr "Rəqəm, onluq"
+
+#: gucharmap/gucharmap-unicode-info.c:171
+msgid "Number, Letter"
+msgstr "Rəqəm, hərf"
+
+#: gucharmap/gucharmap-unicode-info.c:172
+msgid "Number, Other"
+msgstr "Rəqəm, digər"
+
+#: gucharmap/gucharmap-unicode-info.c:173
+msgid "Punctuation, Connector"
+msgstr "Durğu işarəsi, birləşdirici"
+
+#: gucharmap/gucharmap-unicode-info.c:174
+msgid "Punctuation, Dash"
+msgstr "Durğu işarəsi, tire"
+
+#: gucharmap/gucharmap-unicode-info.c:175
+msgid "Punctuation, Close"
+msgstr "Durğu işarəsi, bağlayan"
+
+#: gucharmap/gucharmap-unicode-info.c:176
+msgid "Punctuation, Final Quote"
+msgstr "Durğu işarəsi, bağlayan dırnaq"
+
+#: gucharmap/gucharmap-unicode-info.c:177
+msgid "Punctuation, Initial Quote"
+msgstr "Durğu işarəsi, açan dırnaq"
+
+#: gucharmap/gucharmap-unicode-info.c:178
+msgid "Punctuation, Other"
+msgstr "Durğu işarəsi, digər"
+
+#: gucharmap/gucharmap-unicode-info.c:179
+msgid "Punctuation, Open"
+msgstr "Durğu işarəsi, açan"
+
+#: gucharmap/gucharmap-unicode-info.c:180
+msgid "Symbol, Currency"
+msgstr "Simvol, valyuta"
+
+#: gucharmap/gucharmap-unicode-info.c:181
+msgid "Symbol, Modifier"
+msgstr "Simvol, dəyişdirici"
+
+#: gucharmap/gucharmap-unicode-info.c:182
+msgid "Symbol, Math"
+msgstr "Simvol, riyaziyyat"
+
+#: gucharmap/gucharmap-unicode-info.c:183
+msgid "Symbol, Other"
+msgstr "Simvol, digər"
+
+#: gucharmap/gucharmap-unicode-info.c:184
+msgid "Separator, Line"
+msgstr "Ayırıcı, sətir"
+
+#: gucharmap/gucharmap-unicode-info.c:185
+msgid "Separator, Paragraph"
+msgstr "Ayırıcı, abzas"
+
+#: gucharmap/gucharmap-unicode-info.c:186
+msgid "Separator, Space"
+msgstr "Ayırıcı, boşluq"
+
+#: gucharmap/gucharmap-window.c:430
+msgid "Gucharmap is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version."
+msgstr "Gucharmap azad proqram təminatıdır; siz onu Free Software Foundation tərəfindən dərc edilmiş GNU Ümumi İctimai Lisenziyasının 3-cü versiyası və ya (istəyinizə görə) hər hansı sonrakı versiyasının şərtləri ilə yenidən yaya və/və ya dəyişə bilərsiniz."
+
+#: gucharmap/gucharmap-window.c:434
+msgid "Permission is hereby granted, free of charge, to any person obtaining a copy of the Unicode data files to deal in them without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, and/or sell copies."
+msgstr "Unicode verilən fayllarının surətini əldə edən hər kəsə onlardan məhdudiyyətsiz istifadə etmək, o cümlədən surətlərini istifadə etmək, kopyalamaq, dəyişmək, birləşdirmək, dərc etmək, yaymaq və/və ya satmaq üçün bununla ödənişsiz icazə verilir."
+
+#: gucharmap/gucharmap-window.c:438
+msgid "Gucharmap and the Unicode data files are distributed in the hope that they will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License and Unicode Copyright for more details."
+msgstr "Gucharmap və Unicode verilən faylları faydalı olacağı ümidi ilə yayılır, lakin HEÇ BİR ZƏMANƏT VERİLMİR; hətta SATIŞA YARARLILIQ və ya MÜƏYYƏN MƏQSƏDƏ UYĞUNLUQ barədə nəzərdə tutulan zəmanət də yoxdur.  Ətraflı məlumat üçün GNU Ümumi İctimai Lisenziyasına və Unicode müəllif hüququna baxın."
+
+#: gucharmap/gucharmap-window.c:442
+msgid "You should have received a copy of the GNU General Public License along with Gucharmap; if not, write to the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1335 USA"
+msgstr "Gucharmap ilə birlikdə GNU Ümumi İctimai Lisenziyasının surətini almış olmalısınız; almamısınızsa, bu ünvana yazın: Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1335 USA"
+
+#: gucharmap/gucharmap-window.c:445
+msgid "Also you should have received a copy of the Unicode Copyright along with Gucharmap; you can always find it at Unicode's website: https://www.unicode.org/copyright.html"
+msgstr "Həmçinin Gucharmap ilə birlikdə Unicode müəllif hüququnun surətini də almış olmalısınız; onu həmişə Unicode-un saytında tapa bilərsiniz: https://www.unicode.org/copyright.html"
+
+#: gucharmap/gucharmap-window.c:455 gucharmap/main.c:105
+msgid "GNOME Character Map"
+msgstr "GNOME Simvol xəritəsi"
+
+#: gucharmap/gucharmap-window.c:457
+msgid "Based on the Unicode Character Database 16.0.0"
+msgstr "Unicode Simvol Verilənlər Bazası 16.0.0 əsasında"
+
+#: gucharmap/gucharmap-window.c:467
+msgid "translator-credits"
+msgstr "Ramal Rahimov <jhonaluman@gmail.com>, 2026"
+
+#: gucharmap/gucharmap-window.c:556
+msgid "Next Script"
+msgstr "Növbəti yazı növü"
+
+#: gucharmap/gucharmap-window.c:556
+msgid "Previous Script"
+msgstr "Əvvəlki yazı növü"
+
+#: gucharmap/gucharmap-window.c:561
+msgid "Next Block"
+msgstr "Növbəti blok"
+
+#: gucharmap/gucharmap-window.c:561
+msgid "Previous Block"
+msgstr "Əvvəlki blok"
+
+#. Text to copy entry + button
+#: gucharmap/gucharmap-window.c:793
+msgid "_Text to copy:"
+msgstr "Kopyalanacaq _mətn:"
+
+#: gucharmap/gucharmap-window.c:800
+msgid "Copy to the clipboard."
+msgstr "Mübadilə buferinə kopyala."
+
+#: gucharmap/main.c:253
+msgid "Page _Setup"
+msgstr "Səhifə _quraşdırması"
+
+#. g_menu_append (G_MENU (model), _("Print Preview"), "win.print-preview");
+#: gucharmap/main.c:255
+msgid "_Print"
+msgstr "_Çap et"
+
+#: gucharmap/main.c:304
+msgid "Font to start with; ex: 'Serif 27'"
+msgstr "Başlanğıc şrifti; məs.: “Serif 27”"
+
+#: gucharmap/main.c:304
+msgid "FONT"
+msgstr "ŞRİFT"
+
+#: gucharmap/main.c:310
+msgid "[STRING…]"
+msgstr "[SƏTİR…]"
+
+#: gucharmap/org.gnome.Charmap.gschema.xml:32
+msgid "Character map grouping method"
+msgstr "Simvol xəritəsinin qruplaşdırma üsulu"
+
+#: gucharmap/org.gnome.Charmap.gschema.xml:33
+msgid "This is how the characters in the character map are grouped. The characters can either be grouped by 'script' or 'block'."
+msgstr "Simvol xəritəsindəki simvolların necə qruplaşdırıldığı. Simvollar “script” (yazı növü) və ya “block” (blok) üzrə qruplaşdırıla bilər."
+
+#: gucharmap/org.gnome.Charmap.gschema.xml:41
+msgid "Character map font description"
+msgstr "Simvol xəritəsinin şrift təsviri"
+
+#: gucharmap/org.gnome.Charmap.gschema.xml:42
+msgid "The font to use for the character map. If set to 'nothing' then the default is the system font with the size doubled. Otherwise it should be a font description string like 'Sans 24'."
+msgstr "Simvol xəritəsi üçün istifadə olunacaq şrift. “nothing” təyin edilibsə, standart olaraq sistem şrifti ikiqat ölçüdə istifadə olunur. Əks halda “Sans 24” kimi şrift təsviri sətri olmalıdır."
+
+#: gucharmap/org.gnome.Charmap.gschema.xml:51
+msgid "Snap number of columns to a power of two"
+msgstr "Sütunların sayını ikinin qüvvətinə uyğunlaşdır"
+
+#: gucharmap/org.gnome.Charmap.gschema.xml:52
+msgid "The number of columns in the character map grid is determined by the width of the window. If this setting is 'true' then the value will be forced to the nearest power of two."
+msgstr "Simvol xəritəsi şəbəkəsindəki sütunların sayı pəncərənin eni ilə müəyyən edilir. Bu tənzimləmə “true” olduqda, qiymət ikinin ən yaxın qüvvətinə yuvarlaqlaşdırılır."
+
+#: gucharmap/org.gnome.Charmap.gschema.xml:62
+msgid "Last selected character"
+msgstr "Son seçilmiş simvol"
+
+#: gucharmap/org.gnome.Charmap.gschema.xml:63
+msgid "This is the last character that was selected in the character map (and will be selected again when the character map is next started). By default, it is the first letter of the alphabet in the current locale."
+msgstr "Simvol xəritəsində seçilmiş son simvol (simvol xəritəsi növbəti dəfə başlayanda yenidən seçiləcək). Standart olaraq cari lokalın əlifbasının birinci hərfidir."
+
+#. The unicode code point of the first letter of the alphabet
+#: gucharmap/org.gnome.Charmap.gschema.xml:72
+msgctxt "First letter"
+msgid "0x41"
+msgstr "0x41"
+
+#: gucharmap/unicode-i18n.h:6 gucharmap/unicode-i18n.h:345
+msgid "Adlam"
+msgstr "Adlam"
+
+#: gucharmap/unicode-i18n.h:7
+msgid "Aegean Numbers"
+msgstr "Egey rəqəmləri"
+
+#: gucharmap/unicode-i18n.h:8 gucharmap/unicode-i18n.h:346
+msgid "Ahom"
+msgstr "Ahom"
+
+#: gucharmap/unicode-i18n.h:9
+msgid "Alchemical Symbols"
+msgstr "Əlkimya simvolları"
+
+#: gucharmap/unicode-i18n.h:10
+msgid "Alphabetic Presentation Forms"
+msgstr "Əlifba təqdimat formaları"
+
+#: gucharmap/unicode-i18n.h:11 gucharmap/unicode-i18n.h:347
+msgid "Anatolian Hieroglyphs"
+msgstr "Anadolu heroqlifləri"
+
+#: gucharmap/unicode-i18n.h:12
+msgid "Ancient Greek Musical Notation"
+msgstr "Qədim yunan musiqi notları"
+
+#: gucharmap/unicode-i18n.h:13
+msgid "Ancient Greek Numbers"
+msgstr "Qədim yunan rəqəmləri"
+
+#: gucharmap/unicode-i18n.h:14
+msgid "Ancient Symbols"
+msgstr "Qədim simvollar"
+
+#: gucharmap/unicode-i18n.h:15 gucharmap/unicode-i18n.h:348
+msgid "Arabic"
+msgstr "Ərəb"
+
+#: gucharmap/unicode-i18n.h:16
+msgid "Arabic Extended-A"
+msgstr "Ərəb Genişləndirilmiş-A"
+
+#: gucharmap/unicode-i18n.h:17
+msgid "Arabic Extended-B"
+msgstr "Ərəb Genişləndirilmiş-B"
+
+#: gucharmap/unicode-i18n.h:18
+msgid "Arabic Extended-C"
+msgstr "Ərəb Genişləndirilmiş-C"
+
+#: gucharmap/unicode-i18n.h:19
+msgid "Arabic Mathematical Alphabetic Symbols"
+msgstr "Ərəb riyazi hərf simvolları"
+
+#: gucharmap/unicode-i18n.h:20
+msgid "Arabic Presentation Forms-A"
+msgstr "Ərəb təqdimat formaları-A"
+
+#: gucharmap/unicode-i18n.h:21
+msgid "Arabic Presentation Forms-B"
+msgstr "Ərəb təqdimat formaları-B"
+
+#: gucharmap/unicode-i18n.h:22
+msgid "Arabic Supplement"
+msgstr "Ərəb əlavəsi"
+
+#: gucharmap/unicode-i18n.h:23 gucharmap/unicode-i18n.h:349
+msgid "Armenian"
+msgstr "Erməni"
+
+#: gucharmap/unicode-i18n.h:24
+msgid "Arrows"
+msgstr "Oxlar"
+
+#: gucharmap/unicode-i18n.h:25 gucharmap/unicode-i18n.h:350
+msgid "Avestan"
+msgstr "Avestan"
+
+#: gucharmap/unicode-i18n.h:26 gucharmap/unicode-i18n.h:351
+msgid "Balinese"
+msgstr "Balinese"
+
+#: gucharmap/unicode-i18n.h:27 gucharmap/unicode-i18n.h:352
+msgid "Bamum"
+msgstr "Bamum"
+
+#: gucharmap/unicode-i18n.h:28
+msgid "Bamum Supplement"
+msgstr "Bamum əlavəsi"
+
+#: gucharmap/unicode-i18n.h:29
+msgid "Basic Latin"
+msgstr "Əsas latın"
+
+#: gucharmap/unicode-i18n.h:30 gucharmap/unicode-i18n.h:353
+msgid "Bassa Vah"
+msgstr "Bassa Vah"
+
+#: gucharmap/unicode-i18n.h:31 gucharmap/unicode-i18n.h:354
+msgid "Batak"
+msgstr "Batak"
+
+#: gucharmap/unicode-i18n.h:32 gucharmap/unicode-i18n.h:355
+msgid "Bengali"
+msgstr "Benqal"
+
+#: gucharmap/unicode-i18n.h:33 gucharmap/unicode-i18n.h:356
+msgid "Bhaiksuki"
+msgstr "Bhaiksuki"
+
+#: gucharmap/unicode-i18n.h:34
+msgid "Block Elements"
+msgstr "Blok elementləri"
+
+#: gucharmap/unicode-i18n.h:35 gucharmap/unicode-i18n.h:357
+msgid "Bopomofo"
+msgstr "Bopomofo"
+
+#: gucharmap/unicode-i18n.h:36
+msgid "Bopomofo Extended"
+msgstr "Bopomofo Genişləndirilmiş"
+
+#: gucharmap/unicode-i18n.h:37
+msgid "Box Drawing"
+msgstr "Çərçivə elementləri"
+
+#: gucharmap/unicode-i18n.h:38 gucharmap/unicode-i18n.h:358
+msgid "Brahmi"
+msgstr "Brahmi"
+
+#: gucharmap/unicode-i18n.h:39
+msgid "Braille Patterns"
+msgstr "Brayl naxışları"
+
+#: gucharmap/unicode-i18n.h:40 gucharmap/unicode-i18n.h:360
+msgid "Buginese"
+msgstr "Buginese"
+
+#: gucharmap/unicode-i18n.h:41 gucharmap/unicode-i18n.h:361
+msgid "Buhid"
+msgstr "Buhid"
+
+#: gucharmap/unicode-i18n.h:42
+msgid "Byzantine Musical Symbols"
+msgstr "Bizans musiqi simvolları"
+
+#: gucharmap/unicode-i18n.h:43
+msgid "CJK Compatibility"
+msgstr "CJK uyğunluğu"
+
+#: gucharmap/unicode-i18n.h:44
+msgid "CJK Compatibility Forms"
+msgstr "CJK uyğunluq formaları"
+
+#: gucharmap/unicode-i18n.h:45
+msgid "CJK Compatibility Ideographs"
+msgstr "CJK uyğunluq ideoqrafları"
+
+#: gucharmap/unicode-i18n.h:46
+msgid "CJK Compatibility Ideographs Supplement"
+msgstr "CJK uyğunluq ideoqrafları əlavəsi"
+
+#: gucharmap/unicode-i18n.h:47
+msgid "CJK Radicals Supplement"
+msgstr "CJK radikalları əlavəsi"
+
+#: gucharmap/unicode-i18n.h:48
+msgid "CJK Strokes"
+msgstr "CJK cizgiləri"
+
+#: gucharmap/unicode-i18n.h:49
+msgid "CJK Symbols and Punctuation"
+msgstr "CJK simvolları və durğu işarələri"
+
+#: gucharmap/unicode-i18n.h:50
+msgid "CJK Unified Ideographs"
+msgstr "CJK vahid ideoqrafları"
+
+#: gucharmap/unicode-i18n.h:51
+msgid "CJK Unified Ideographs Extension A"
+msgstr "CJK vahid ideoqrafları, genişləndirmə A"
+
+#: gucharmap/unicode-i18n.h:52
+msgid "CJK Unified Ideographs Extension B"
+msgstr "CJK vahid ideoqrafları, genişləndirmə B"
+
+#: gucharmap/unicode-i18n.h:53
+msgid "CJK Unified Ideographs Extension C"
+msgstr "CJK vahid ideoqrafları, genişləndirmə C"
+
+#: gucharmap/unicode-i18n.h:54
+msgid "CJK Unified Ideographs Extension D"
+msgstr "CJK vahid ideoqrafları, genişləndirmə D"
+
+#: gucharmap/unicode-i18n.h:55
+msgid "CJK Unified Ideographs Extension E"
+msgstr "CJK vahid ideoqrafları, genişləndirmə E"
+
+#: gucharmap/unicode-i18n.h:56
+msgid "CJK Unified Ideographs Extension F"
+msgstr "CJK vahid ideoqrafları, genişləndirmə F"
+
+#: gucharmap/unicode-i18n.h:57
+msgid "CJK Unified Ideographs Extension G"
+msgstr "CJK vahid ideoqrafları, genişləndirmə G"
+
+#: gucharmap/unicode-i18n.h:58
+msgid "CJK Unified Ideographs Extension H"
+msgstr "CJK vahid ideoqrafları, genişləndirmə H"
+
+#: gucharmap/unicode-i18n.h:59
+msgid "CJK Unified Ideographs Extension I"
+msgstr "CJK vahid ideoqrafları, genişləndirmə I"
+
+#: gucharmap/unicode-i18n.h:60 gucharmap/unicode-i18n.h:363
+msgid "Carian"
+msgstr "Carian"
+
+#: gucharmap/unicode-i18n.h:61 gucharmap/unicode-i18n.h:364
+msgid "Caucasian Albanian"
+msgstr "Qafqaz albanı"
+
+#: gucharmap/unicode-i18n.h:62 gucharmap/unicode-i18n.h:365
+msgid "Chakma"
+msgstr "Chakma"
+
+#: gucharmap/unicode-i18n.h:63 gucharmap/unicode-i18n.h:366
+msgid "Cham"
+msgstr "Cham"
+
+#: gucharmap/unicode-i18n.h:64 gucharmap/unicode-i18n.h:367
+msgid "Cherokee"
+msgstr "Çeroki"
+
+#: gucharmap/unicode-i18n.h:65
+msgid "Cherokee Supplement"
+msgstr "Çeroki əlavəsi"
+
+#: gucharmap/unicode-i18n.h:66
+msgid "Chess Symbols"
+msgstr "Şahmat simvolları"
+
+#: gucharmap/unicode-i18n.h:67 gucharmap/unicode-i18n.h:368
+msgid "Chorasmian"
+msgstr "Chorasmian"
+
+#: gucharmap/unicode-i18n.h:68
+msgid "Combining Diacritical Marks"
+msgstr "Birləşən diakritik işarələr"
+
+#: gucharmap/unicode-i18n.h:69
+msgid "Combining Diacritical Marks Extended"
+msgstr "Genişləndirilmiş birləşən diakritik işarələr"
+
+#: gucharmap/unicode-i18n.h:70
+msgid "Combining Diacritical Marks Supplement"
+msgstr "Birləşən diakritik işarələr əlavəsi"
+
+#: gucharmap/unicode-i18n.h:71
+msgid "Combining Diacritical Marks for Symbols"
+msgstr "Simvollar üçün birləşən diakritik işarələr"
+
+#: gucharmap/unicode-i18n.h:72
+msgid "Combining Half Marks"
+msgstr "Birləşən yarım işarələr"
+
+#: gucharmap/unicode-i18n.h:73
+msgid "Common Indic Number Forms"
+msgstr "Ümumi hind rəqəm formaları"
+
+#: gucharmap/unicode-i18n.h:74
+msgid "Control Pictures"
+msgstr "İdarəetmə təsvirləri"
+
+#: gucharmap/unicode-i18n.h:75 gucharmap/unicode-i18n.h:370
+msgid "Coptic"
+msgstr "Coptic"
+
+#: gucharmap/unicode-i18n.h:76
+msgid "Coptic Epact Numbers"
+msgstr "Kopt epakt rəqəmləri"
+
+#: gucharmap/unicode-i18n.h:77
+msgid "Counting Rod Numerals"
+msgstr "Hesab çubuğu rəqəmləri"
+
+#: gucharmap/unicode-i18n.h:78 gucharmap/unicode-i18n.h:371
+msgid "Cuneiform"
+msgstr "Mixi yazı"
+
+#: gucharmap/unicode-i18n.h:79
+msgid "Cuneiform Numbers and Punctuation"
+msgstr "Mixi rəqəmlər və durğu işarələri"
+
+#: gucharmap/unicode-i18n.h:80
+msgid "Currency Symbols"
+msgstr "Valyuta simvolları"
+
+#: gucharmap/unicode-i18n.h:81
+msgid "Cypriot Syllabary"
+msgstr "Kipr heca yazısı"
+
+#: gucharmap/unicode-i18n.h:82
+msgid "Cypro-Minoan"
+msgstr "Kipr-Minoy"
+
+#: gucharmap/unicode-i18n.h:83 gucharmap/unicode-i18n.h:374
+msgid "Cyrillic"
+msgstr "Kiril"
+
+#: gucharmap/unicode-i18n.h:84
+msgid "Cyrillic Extended-A"
+msgstr "Kiril Genişləndirilmiş-A"
+
+#: gucharmap/unicode-i18n.h:85
+msgid "Cyrillic Extended-B"
+msgstr "Kiril Genişləndirilmiş-B"
+
+#: gucharmap/unicode-i18n.h:86
+msgid "Cyrillic Extended-C"
+msgstr "Kiril Genişləndirilmiş-C"
+
+#: gucharmap/unicode-i18n.h:87
+msgid "Cyrillic Extended-D"
+msgstr "Kiril Genişləndirilmiş-D"
+
+#: gucharmap/unicode-i18n.h:88
+msgid "Cyrillic Supplement"
+msgstr "Kiril əlavəsi"
+
+#: gucharmap/unicode-i18n.h:89 gucharmap/unicode-i18n.h:375
+msgid "Deseret"
+msgstr "Deseret"
+
+#: gucharmap/unicode-i18n.h:90 gucharmap/unicode-i18n.h:376
+msgid "Devanagari"
+msgstr "Devanaqari"
+
+#: gucharmap/unicode-i18n.h:91
+msgid "Devanagari Extended"
+msgstr "Devanaqari Genişləndirilmiş"
+
+#: gucharmap/unicode-i18n.h:92
+msgid "Devanagari Extended-A"
+msgstr "Devanaqari Genişləndirilmiş-A"
+
+#: gucharmap/unicode-i18n.h:93
+msgid "Dingbats"
+msgstr "Bəzək simvolları"
+
+#: gucharmap/unicode-i18n.h:94 gucharmap/unicode-i18n.h:377
+msgid "Dives Akuru"
+msgstr "Dives Akuru"
+
+#: gucharmap/unicode-i18n.h:95 gucharmap/unicode-i18n.h:378
+msgid "Dogra"
+msgstr "Dogra"
+
+#: gucharmap/unicode-i18n.h:96
+msgid "Domino Tiles"
+msgstr "Domino daşları"
+
+#: gucharmap/unicode-i18n.h:97 gucharmap/unicode-i18n.h:379
+msgid "Duployan"
+msgstr "Duployan"
+
+#: gucharmap/unicode-i18n.h:98
+msgid "Early Dynastic Cuneiform"
+msgstr "Erkən sülalə mixi yazısı"
+
+#: gucharmap/unicode-i18n.h:99
+msgid "Egyptian Hieroglyph Format Controls"
+msgstr "Misir heroqliflərinin format idarəetmələri"
+
+#: gucharmap/unicode-i18n.h:100 gucharmap/unicode-i18n.h:380
+msgid "Egyptian Hieroglyphs"
+msgstr "Misir heroqlifləri"
+
+#: gucharmap/unicode-i18n.h:101
+msgid "Egyptian Hieroglyphs Extended-A"
+msgstr "Misir heroqlifləri Genişləndirilmiş-A"
+
+#: gucharmap/unicode-i18n.h:102 gucharmap/unicode-i18n.h:381
+msgid "Elbasan"
+msgstr "Elbasan"
+
+#: gucharmap/unicode-i18n.h:103 gucharmap/unicode-i18n.h:382
+msgid "Elymaic"
+msgstr "Elymaic"
+
+#: gucharmap/unicode-i18n.h:104
+msgid "Emoticons"
+msgstr "Emosiya simvolları"
+
+#: gucharmap/unicode-i18n.h:105
+msgid "Enclosed Alphanumeric Supplement"
+msgstr "Çərçivəli hərf-rəqəm əlavəsi"
+
+#: gucharmap/unicode-i18n.h:106
+msgid "Enclosed Alphanumerics"
+msgstr "Çərçivəli hərf-rəqəmlər"
+
+#: gucharmap/unicode-i18n.h:107
+msgid "Enclosed CJK Letters and Months"
+msgstr "Çərçivəli CJK hərfləri və ayları"
+
+#: gucharmap/unicode-i18n.h:108
+msgid "Enclosed Ideographic Supplement"
+msgstr "Çərçivəli ideoqraf əlavəsi"
+
+#: gucharmap/unicode-i18n.h:109 gucharmap/unicode-i18n.h:383
+msgid "Ethiopic"
+msgstr "Efiop"
+
+#: gucharmap/unicode-i18n.h:110
+msgid "Ethiopic Extended"
+msgstr "Efiop Genişləndirilmiş"
+
+#: gucharmap/unicode-i18n.h:111
+msgid "Ethiopic Extended-A"
+msgstr "Efiop Genişləndirilmiş-A"
+
+#: gucharmap/unicode-i18n.h:112
+msgid "Ethiopic Extended-B"
+msgstr "Efiop Genişləndirilmiş-B"
+
+#: gucharmap/unicode-i18n.h:113
+msgid "Ethiopic Supplement"
+msgstr "Efiop əlavəsi"
+
+#: gucharmap/unicode-i18n.h:114 gucharmap/unicode-i18n.h:384
+msgid "Garay"
+msgstr "Garay"
+
+#: gucharmap/unicode-i18n.h:115
+msgid "General Punctuation"
+msgstr "Ümumi durğu işarələri"
+
+#: gucharmap/unicode-i18n.h:116
+msgid "Geometric Shapes"
+msgstr "Həndəsi fiqurlar"
+
+#: gucharmap/unicode-i18n.h:117
+msgid "Geometric Shapes Extended"
+msgstr "Genişləndirilmiş həndəsi fiqurlar"
+
+#: gucharmap/unicode-i18n.h:118 gucharmap/unicode-i18n.h:385
+msgid "Georgian"
+msgstr "Gürcü"
+
+#: gucharmap/unicode-i18n.h:119
+msgid "Georgian Extended"
+msgstr "Gürcü Genişləndirilmiş"
+
+#: gucharmap/unicode-i18n.h:120
+msgid "Georgian Supplement"
+msgstr "Gürcü əlavəsi"
+
+#: gucharmap/unicode-i18n.h:121 gucharmap/unicode-i18n.h:386
+msgid "Glagolitic"
+msgstr "Qlaqolitik"
+
+#: gucharmap/unicode-i18n.h:122
+msgid "Glagolitic Supplement"
+msgstr "Qlaqolitik əlavəsi"
+
+#: gucharmap/unicode-i18n.h:123 gucharmap/unicode-i18n.h:387
+msgid "Gothic"
+msgstr "Qot"
+
+#: gucharmap/unicode-i18n.h:124 gucharmap/unicode-i18n.h:388
+msgid "Grantha"
+msgstr "Grantha"
+
+#: gucharmap/unicode-i18n.h:125
+msgid "Greek Extended"
+msgstr "Yunan Genişləndirilmiş"
+
+#: gucharmap/unicode-i18n.h:126
+msgid "Greek and Coptic"
+msgstr "Yunan və kopt"
+
+#: gucharmap/unicode-i18n.h:127 gucharmap/unicode-i18n.h:390
+msgid "Gujarati"
+msgstr "Qucarati"
+
+#: gucharmap/unicode-i18n.h:128 gucharmap/unicode-i18n.h:391
+msgid "Gunjala Gondi"
+msgstr "Gunjala Gondi"
+
+#: gucharmap/unicode-i18n.h:129 gucharmap/unicode-i18n.h:392
+msgid "Gurmukhi"
+msgstr "Qurmuxi"
+
+#: gucharmap/unicode-i18n.h:130 gucharmap/unicode-i18n.h:393
+msgid "Gurung Khema"
+msgstr "Gurung Khema"
+
+#: gucharmap/unicode-i18n.h:131
+msgid "Halfwidth and Fullwidth Forms"
+msgstr "Yarım enli və tam enli formalar"
+
+#: gucharmap/unicode-i18n.h:132
+msgid "Hangul Compatibility Jamo"
+msgstr "Hangıl uyğunluq camosu"
+
+#: gucharmap/unicode-i18n.h:133
+msgid "Hangul Jamo"
+msgstr "Hangıl camo"
+
+#: gucharmap/unicode-i18n.h:134
+msgid "Hangul Jamo Extended-A"
+msgstr "Hangıl camo Genişləndirilmiş-A"
+
+#: gucharmap/unicode-i18n.h:135
+msgid "Hangul Jamo Extended-B"
+msgstr "Hangıl camo Genişləndirilmiş-B"
+
+#: gucharmap/unicode-i18n.h:136
+msgid "Hangul Syllables"
+msgstr "Hangıl hecaları"
+
+#: gucharmap/unicode-i18n.h:137 gucharmap/unicode-i18n.h:396
+msgid "Hanifi Rohingya"
+msgstr "Hanifi Rohingya"
+
+#: gucharmap/unicode-i18n.h:138 gucharmap/unicode-i18n.h:397
+msgid "Hanunoo"
+msgstr "Hanunoo"
+
+#: gucharmap/unicode-i18n.h:139 gucharmap/unicode-i18n.h:398
+msgid "Hatran"
+msgstr "Hatran"
+
+#: gucharmap/unicode-i18n.h:140 gucharmap/unicode-i18n.h:399
+msgid "Hebrew"
+msgstr "İvrit"
+
+#: gucharmap/unicode-i18n.h:141
+msgid "High Private Use Surrogates"
+msgstr "Xüsusi istifadə yuxarı surroqatları"
+
+#: gucharmap/unicode-i18n.h:142
+msgid "High Surrogates"
+msgstr "Yuxarı surroqatlar"
+
+#: gucharmap/unicode-i18n.h:143 gucharmap/unicode-i18n.h:400
+msgid "Hiragana"
+msgstr "Hiragana"
+
+#: gucharmap/unicode-i18n.h:144
+msgid "IPA Extensions"
+msgstr "IPA genişləndirmələri"
+
+#: gucharmap/unicode-i18n.h:145
+msgid "Ideographic Description Characters"
+msgstr "İdeoqrafik təsvir simvolları"
+
+#: gucharmap/unicode-i18n.h:146
+msgid "Ideographic Symbols and Punctuation"
+msgstr "İdeoqrafik simvollar və durğu işarələri"
+
+#: gucharmap/unicode-i18n.h:147 gucharmap/unicode-i18n.h:401
+msgid "Imperial Aramaic"
+msgstr "İmperator arami"
+
+#: gucharmap/unicode-i18n.h:148
+msgid "Indic Siyaq Numbers"
+msgstr "Hind siyaq rəqəmləri"
+
+#: gucharmap/unicode-i18n.h:149 gucharmap/unicode-i18n.h:403
+msgid "Inscriptional Pahlavi"
+msgstr "Kitabə pəhləvicəsi"
+
+#: gucharmap/unicode-i18n.h:150 gucharmap/unicode-i18n.h:404
+msgid "Inscriptional Parthian"
+msgstr "Kitabə parfiyacası"
+
+#: gucharmap/unicode-i18n.h:151 gucharmap/unicode-i18n.h:405
+msgid "Javanese"
+msgstr "Yava"
+
+#: gucharmap/unicode-i18n.h:152 gucharmap/unicode-i18n.h:406
+msgid "Kaithi"
+msgstr "Kaithi"
+
+#: gucharmap/unicode-i18n.h:153
+msgid "Kaktovik Numerals"
+msgstr "Kaktovik rəqəmləri"
+
+#: gucharmap/unicode-i18n.h:154
+msgid "Kana Extended-A"
+msgstr "Kana Genişləndirilmiş-A"
+
+#: gucharmap/unicode-i18n.h:155
+msgid "Kana Extended-B"
+msgstr "Kana Genişləndirilmiş-B"
+
+#: gucharmap/unicode-i18n.h:156
+msgid "Kana Supplement"
+msgstr "Kana əlavəsi"
+
+#: gucharmap/unicode-i18n.h:157
+msgid "Kanbun"
+msgstr "Kanbun"
+
+#: gucharmap/unicode-i18n.h:158
+msgid "Kangxi Radicals"
+msgstr "Kansi radikalları"
+
+#: gucharmap/unicode-i18n.h:159 gucharmap/unicode-i18n.h:407
+msgid "Kannada"
+msgstr "Kannada"
+
+#: gucharmap/unicode-i18n.h:160 gucharmap/unicode-i18n.h:408
+msgid "Katakana"
+msgstr "Katakana"
+
+#: gucharmap/unicode-i18n.h:161
+msgid "Katakana Phonetic Extensions"
+msgstr "Katakana fonetik genişləndirmələri"
+
+#: gucharmap/unicode-i18n.h:162 gucharmap/unicode-i18n.h:409
+msgid "Kawi"
+msgstr "Kawi"
+
+#: gucharmap/unicode-i18n.h:163 gucharmap/unicode-i18n.h:410
+msgid "Kayah Li"
+msgstr "Kayah Li"
+
+#: gucharmap/unicode-i18n.h:164 gucharmap/unicode-i18n.h:411
+msgid "Kharoshthi"
+msgstr "Kharoshthi"
+
+#: gucharmap/unicode-i18n.h:165 gucharmap/unicode-i18n.h:412
+msgid "Khitan Small Script"
+msgstr "Kidan kiçik yazısı"
+
+#: gucharmap/unicode-i18n.h:166 gucharmap/unicode-i18n.h:413
+msgid "Khmer"
+msgstr "Kxmer"
+
+#: gucharmap/unicode-i18n.h:167
+msgid "Khmer Symbols"
+msgstr "Kxmer simvolları"
+
+#: gucharmap/unicode-i18n.h:168 gucharmap/unicode-i18n.h:414
+msgid "Khojki"
+msgstr "Khojki"
+
+#: gucharmap/unicode-i18n.h:169 gucharmap/unicode-i18n.h:415
+msgid "Khudawadi"
+msgstr "Khudawadi"
+
+#: gucharmap/unicode-i18n.h:170 gucharmap/unicode-i18n.h:416
+msgid "Kirat Rai"
+msgstr "Kirat Rai"
+
+#: gucharmap/unicode-i18n.h:171 gucharmap/unicode-i18n.h:417
+msgid "Lao"
+msgstr "Laos"
+
+#: gucharmap/unicode-i18n.h:172
+msgid "Latin Extended Additional"
+msgstr "Latın Genişləndirilmiş əlavə"
+
+#: gucharmap/unicode-i18n.h:173
+msgid "Latin Extended-A"
+msgstr "Latın Genişləndirilmiş-A"
+
+#: gucharmap/unicode-i18n.h:174
+msgid "Latin Extended-B"
+msgstr "Latın Genişləndirilmiş-B"
+
+#: gucharmap/unicode-i18n.h:175
+msgid "Latin Extended-C"
+msgstr "Latın Genişləndirilmiş-C"
+
+#: gucharmap/unicode-i18n.h:176
+msgid "Latin Extended-D"
+msgstr "Latın Genişləndirilmiş-D"
+
+#: gucharmap/unicode-i18n.h:177
+msgid "Latin Extended-E"
+msgstr "Latın Genişləndirilmiş-E"
+
+#: gucharmap/unicode-i18n.h:178
+msgid "Latin Extended-F"
+msgstr "Latın Genişləndirilmiş-F"
+
+#: gucharmap/unicode-i18n.h:179
+msgid "Latin Extended-G"
+msgstr "Latın Genişləndirilmiş-G"
+
+#: gucharmap/unicode-i18n.h:180
+msgid "Latin-1 Supplement"
+msgstr "Latın-1 əlavəsi"
+
+#: gucharmap/unicode-i18n.h:181 gucharmap/unicode-i18n.h:419
+msgid "Lepcha"
+msgstr "Lepcha"
+
+#: gucharmap/unicode-i18n.h:182
+msgid "Letterlike Symbols"
+msgstr "Hərfəbənzər simvollar"
+
+#: gucharmap/unicode-i18n.h:183 gucharmap/unicode-i18n.h:420
+msgid "Limbu"
+msgstr "Limbu"
+
+#: gucharmap/unicode-i18n.h:184 gucharmap/unicode-i18n.h:421
+msgid "Linear A"
+msgstr "Xətti A"
+
+#: gucharmap/unicode-i18n.h:185
+msgid "Linear B Ideograms"
+msgstr "Xətti B ideoqramları"
+
+#: gucharmap/unicode-i18n.h:186
+msgid "Linear B Syllabary"
+msgstr "Xətti B heca yazısı"
+
+#: gucharmap/unicode-i18n.h:187 gucharmap/unicode-i18n.h:423
+msgid "Lisu"
+msgstr "Lisu"
+
+#: gucharmap/unicode-i18n.h:188
+msgid "Lisu Supplement"
+msgstr "Lisu əlavəsi"
+
+#: gucharmap/unicode-i18n.h:189
+msgid "Low Surrogates"
+msgstr "Aşağı surroqatlar"
+
+#: gucharmap/unicode-i18n.h:190 gucharmap/unicode-i18n.h:424
+msgid "Lycian"
+msgstr "Likiya"
+
+#: gucharmap/unicode-i18n.h:191 gucharmap/unicode-i18n.h:425
+msgid "Lydian"
+msgstr "Lidiya"
+
+#: gucharmap/unicode-i18n.h:192 gucharmap/unicode-i18n.h:426
+msgid "Mahajani"
+msgstr "Mahajani"
+
+#: gucharmap/unicode-i18n.h:193
+msgid "Mahjong Tiles"
+msgstr "Maconq daşları"
+
+#: gucharmap/unicode-i18n.h:194 gucharmap/unicode-i18n.h:427
+msgid "Makasar"
+msgstr "Makasar"
+
+#: gucharmap/unicode-i18n.h:195 gucharmap/unicode-i18n.h:428
+msgid "Malayalam"
+msgstr "Malayalam"
+
+#: gucharmap/unicode-i18n.h:196 gucharmap/unicode-i18n.h:429
+msgid "Mandaic"
+msgstr "Mandey"
+
+#: gucharmap/unicode-i18n.h:197 gucharmap/unicode-i18n.h:430
+msgid "Manichaean"
+msgstr "Mani"
+
+#: gucharmap/unicode-i18n.h:198 gucharmap/unicode-i18n.h:431
+msgid "Marchen"
+msgstr "Marchen"
+
+#: gucharmap/unicode-i18n.h:199 gucharmap/unicode-i18n.h:432
+msgid "Masaram Gondi"
+msgstr "Masaram Gondi"
+
+#: gucharmap/unicode-i18n.h:200
+msgid "Mathematical Alphanumeric Symbols"
+msgstr "Riyazi hərf-rəqəm simvolları"
+
+#: gucharmap/unicode-i18n.h:201
+msgid "Mathematical Operators"
+msgstr "Riyazi operatorlar"
+
+#: gucharmap/unicode-i18n.h:202
+msgid "Mayan Numerals"
+msgstr "Mayya rəqəmləri"
+
+#: gucharmap/unicode-i18n.h:203 gucharmap/unicode-i18n.h:433
+msgid "Medefaidrin"
+msgstr "Medefaidrin"
+
+#: gucharmap/unicode-i18n.h:204 gucharmap/unicode-i18n.h:434
+msgid "Meetei Mayek"
+msgstr "Meetei Mayek"
+
+#: gucharmap/unicode-i18n.h:205
+msgid "Meetei Mayek Extensions"
+msgstr "Meetei Mayek genişləndirmələri"
+
+#: gucharmap/unicode-i18n.h:206 gucharmap/unicode-i18n.h:435
+msgid "Mende Kikakui"
+msgstr "Mende Kikakui"
+
+#: gucharmap/unicode-i18n.h:207 gucharmap/unicode-i18n.h:436
+msgid "Meroitic Cursive"
+msgstr "Meroe kursivi"
+
+#: gucharmap/unicode-i18n.h:208 gucharmap/unicode-i18n.h:437
+msgid "Meroitic Hieroglyphs"
+msgstr "Meroe heroqlifləri"
+
+#: gucharmap/unicode-i18n.h:209 gucharmap/unicode-i18n.h:438
+msgid "Miao"
+msgstr "Miao"
+
+#: gucharmap/unicode-i18n.h:210
+msgid "Miscellaneous Mathematical Symbols-A"
+msgstr "Müxtəlif riyazi simvollar-A"
+
+#: gucharmap/unicode-i18n.h:211
+msgid "Miscellaneous Mathematical Symbols-B"
+msgstr "Müxtəlif riyazi simvollar-B"
+
+#: gucharmap/unicode-i18n.h:212
+msgid "Miscellaneous Symbols"
+msgstr "Müxtəlif simvollar"
+
+#: gucharmap/unicode-i18n.h:213
+msgid "Miscellaneous Symbols and Arrows"
+msgstr "Müxtəlif simvollar və oxlar"
+
+#: gucharmap/unicode-i18n.h:214
+msgid "Miscellaneous Symbols and Pictographs"
+msgstr "Müxtəlif simvollar və piktoqramlar"
+
+#: gucharmap/unicode-i18n.h:215
+msgid "Miscellaneous Technical"
+msgstr "Müxtəlif texniki"
+
+#: gucharmap/unicode-i18n.h:216 gucharmap/unicode-i18n.h:439
+msgid "Modi"
+msgstr "Modi"
+
+#: gucharmap/unicode-i18n.h:217
+msgid "Modifier Tone Letters"
+msgstr "Dəyişdirici ton hərfləri"
+
+#: gucharmap/unicode-i18n.h:218 gucharmap/unicode-i18n.h:440
+msgid "Mongolian"
+msgstr "Monqol"
+
+#: gucharmap/unicode-i18n.h:219
+msgid "Mongolian Supplement"
+msgstr "Monqol əlavəsi"
+
+#: gucharmap/unicode-i18n.h:220 gucharmap/unicode-i18n.h:441
+msgid "Mro"
+msgstr "Mro"
+
+#: gucharmap/unicode-i18n.h:221 gucharmap/unicode-i18n.h:442
+msgid "Multani"
+msgstr "Multani"
+
+#: gucharmap/unicode-i18n.h:222
+msgid "Musical Symbols"
+msgstr "Musiqi simvolları"
+
+#: gucharmap/unicode-i18n.h:223 gucharmap/unicode-i18n.h:443
+msgid "Myanmar"
+msgstr "Myanma"
+
+#: gucharmap/unicode-i18n.h:224
+msgid "Myanmar Extended-A"
+msgstr "Myanma Genişləndirilmiş-A"
+
+#: gucharmap/unicode-i18n.h:225
+msgid "Myanmar Extended-B"
+msgstr "Myanma Genişləndirilmiş-B"
+
+#: gucharmap/unicode-i18n.h:226
+msgid "Myanmar Extended-C"
+msgstr "Myanma Genişləndirilmiş-C"
+
+#: gucharmap/unicode-i18n.h:227 gucharmap/unicode-i18n.h:444
+msgid "N'Ko"
+msgstr "N'Ko"
+
+#: gucharmap/unicode-i18n.h:228 gucharmap/unicode-i18n.h:445
+msgid "Nabataean"
+msgstr "Nabatey"
+
+#: gucharmap/unicode-i18n.h:229 gucharmap/unicode-i18n.h:446
+msgid "Nag Mundari"
+msgstr "Nag Mundari"
+
+#: gucharmap/unicode-i18n.h:230 gucharmap/unicode-i18n.h:447
+msgid "Nandinagari"
+msgstr "Nandinagari"
+
+#: gucharmap/unicode-i18n.h:231 gucharmap/unicode-i18n.h:448
+msgid "New Tai Lue"
+msgstr "Yeni tay lı"
+
+#: gucharmap/unicode-i18n.h:232 gucharmap/unicode-i18n.h:449
+msgid "Newa"
+msgstr "Newa"
+
+#: gucharmap/unicode-i18n.h:233
+msgid "Number Forms"
+msgstr "Rəqəm formaları"
+
+#: gucharmap/unicode-i18n.h:234 gucharmap/unicode-i18n.h:450
+msgid "Nushu"
+msgstr "Nushu"
+
+#: gucharmap/unicode-i18n.h:235 gucharmap/unicode-i18n.h:451
+msgid "Nyiakeng Puachue Hmong"
+msgstr "Nyiakeng Puachue Hmong"
+
+#: gucharmap/unicode-i18n.h:236 gucharmap/unicode-i18n.h:452
+msgid "Ogham"
+msgstr "Oqam"
+
+#: gucharmap/unicode-i18n.h:237 gucharmap/unicode-i18n.h:453
+msgid "Ol Chiki"
+msgstr "Ol Chiki"
+
+#: gucharmap/unicode-i18n.h:238 gucharmap/unicode-i18n.h:454
+msgid "Ol Onal"
+msgstr "Ol Onal"
+
+#: gucharmap/unicode-i18n.h:239 gucharmap/unicode-i18n.h:455
+msgid "Old Hungarian"
+msgstr "Qədim macar"
+
+#: gucharmap/unicode-i18n.h:240 gucharmap/unicode-i18n.h:456
+msgid "Old Italic"
+msgstr "Qədim italik"
+
+#: gucharmap/unicode-i18n.h:241 gucharmap/unicode-i18n.h:457
+msgid "Old North Arabian"
+msgstr "Qədim şimali ərəb"
+
+#: gucharmap/unicode-i18n.h:242 gucharmap/unicode-i18n.h:458
+msgid "Old Permic"
+msgstr "Qədim perm"
+
+#: gucharmap/unicode-i18n.h:243 gucharmap/unicode-i18n.h:459
+msgid "Old Persian"
+msgstr "Qədim fars"
+
+#: gucharmap/unicode-i18n.h:244 gucharmap/unicode-i18n.h:460
+msgid "Old Sogdian"
+msgstr "Qədim soqd"
+
+#: gucharmap/unicode-i18n.h:245 gucharmap/unicode-i18n.h:461
+msgid "Old South Arabian"
+msgstr "Qədim cənubi ərəb"
+
+#: gucharmap/unicode-i18n.h:246 gucharmap/unicode-i18n.h:462
+msgid "Old Turkic"
+msgstr "Qədim türk"
+
+#: gucharmap/unicode-i18n.h:247 gucharmap/unicode-i18n.h:463
+msgid "Old Uyghur"
+msgstr "Qədim uyğur"
+
+#: gucharmap/unicode-i18n.h:248
+msgid "Optical Character Recognition"
+msgstr "Optik simvol tanıma"
+
+#: gucharmap/unicode-i18n.h:249 gucharmap/unicode-i18n.h:464
+msgid "Oriya"
+msgstr "Oriya"
+
+#: gucharmap/unicode-i18n.h:250
+msgid "Ornamental Dingbats"
+msgstr "Bəzək işarələri"
+
+#: gucharmap/unicode-i18n.h:251 gucharmap/unicode-i18n.h:465
+msgid "Osage"
+msgstr "Osage"
+
+#: gucharmap/unicode-i18n.h:252 gucharmap/unicode-i18n.h:466
+msgid "Osmanya"
+msgstr "Osmanya"
+
+#: gucharmap/unicode-i18n.h:253
+msgid "Ottoman Siyaq Numbers"
+msgstr "Osmanlı siyaq rəqəmləri"
+
+#: gucharmap/unicode-i18n.h:254 gucharmap/unicode-i18n.h:467
+msgid "Pahawh Hmong"
+msgstr "Pahawh Hmong"
+
+#: gucharmap/unicode-i18n.h:255 gucharmap/unicode-i18n.h:468
+msgid "Palmyrene"
+msgstr "Palmira"
+
+#: gucharmap/unicode-i18n.h:256 gucharmap/unicode-i18n.h:469
+msgid "Pau Cin Hau"
+msgstr "Pau Cin Hau"
+
+#: gucharmap/unicode-i18n.h:257
+msgid "Phags-pa"
+msgstr "Phags-pa"
+
+#: gucharmap/unicode-i18n.h:258
+msgid "Phaistos Disc"
+msgstr "Fest diski"
+
+#: gucharmap/unicode-i18n.h:259 gucharmap/unicode-i18n.h:471
+msgid "Phoenician"
+msgstr "Finikiya"
+
+#: gucharmap/unicode-i18n.h:260
+msgid "Phonetic Extensions"
+msgstr "Fonetik genişləndirmələr"
+
+#: gucharmap/unicode-i18n.h:261
+msgid "Phonetic Extensions Supplement"
+msgstr "Fonetik genişləndirmələr əlavəsi"
+
+#: gucharmap/unicode-i18n.h:262
+msgid "Playing Cards"
+msgstr "Oyun kartları"
+
+#: gucharmap/unicode-i18n.h:263
+msgid "Private Use Area"
+msgstr "Xüsusi istifadə sahəsi"
+
+#: gucharmap/unicode-i18n.h:264 gucharmap/unicode-i18n.h:472
+msgid "Psalter Pahlavi"
+msgstr "Məzmur pəhləvicəsi"
+
+#: gucharmap/unicode-i18n.h:265 gucharmap/unicode-i18n.h:473
+msgid "Rejang"
+msgstr "Rejang"
+
+#: gucharmap/unicode-i18n.h:266
+msgid "Rumi Numeral Symbols"
+msgstr "Rumi rəqəm simvolları"
+
+#: gucharmap/unicode-i18n.h:267 gucharmap/unicode-i18n.h:474
+msgid "Runic"
+msgstr "Run"
+
+#: gucharmap/unicode-i18n.h:268 gucharmap/unicode-i18n.h:475
+msgid "Samaritan"
+msgstr "Samaritan"
+
+#: gucharmap/unicode-i18n.h:269 gucharmap/unicode-i18n.h:476
+msgid "Saurashtra"
+msgstr "Saurashtra"
+
+#: gucharmap/unicode-i18n.h:270 gucharmap/unicode-i18n.h:477
+msgid "Sharada"
+msgstr "Sharada"
+
+#: gucharmap/unicode-i18n.h:271 gucharmap/unicode-i18n.h:478
+msgid "Shavian"
+msgstr "Shavian"
+
+#: gucharmap/unicode-i18n.h:272
+msgid "Shorthand Format Controls"
+msgstr "Stenoqrafiya format idarəetmələri"
+
+#: gucharmap/unicode-i18n.h:273 gucharmap/unicode-i18n.h:479
+msgid "Siddham"
+msgstr "Siddham"
+
+#: gucharmap/unicode-i18n.h:274 gucharmap/unicode-i18n.h:481
+msgid "Sinhala"
+msgstr "Sinhal"
+
+#: gucharmap/unicode-i18n.h:275
+msgid "Sinhala Archaic Numbers"
+msgstr "Sinhal arxaik rəqəmləri"
+
+#: gucharmap/unicode-i18n.h:276
+msgid "Small Form Variants"
+msgstr "Kiçik forma variantları"
+
+#: gucharmap/unicode-i18n.h:277
+msgid "Small Kana Extension"
+msgstr "Kiçik kana genişləndirməsi"
+
+#: gucharmap/unicode-i18n.h:278 gucharmap/unicode-i18n.h:482
+msgid "Sogdian"
+msgstr "Soqd"
+
+#: gucharmap/unicode-i18n.h:279 gucharmap/unicode-i18n.h:483
+msgid "Sora Sompeng"
+msgstr "Sora Sompeng"
+
+#: gucharmap/unicode-i18n.h:280 gucharmap/unicode-i18n.h:484
+msgid "Soyombo"
+msgstr "Soyombo"
+
+#: gucharmap/unicode-i18n.h:281
+msgid "Spacing Modifier Letters"
+msgstr "Yer tutan dəyişdirici hərflər"
+
+#: gucharmap/unicode-i18n.h:282
+msgid "Specials"
+msgstr "Xüsusi simvollar"
+
+#: gucharmap/unicode-i18n.h:283 gucharmap/unicode-i18n.h:485
+msgid "Sundanese"
+msgstr "Sunda"
+
+#: gucharmap/unicode-i18n.h:284
+msgid "Sundanese Supplement"
+msgstr "Sunda əlavəsi"
+
+#: gucharmap/unicode-i18n.h:285 gucharmap/unicode-i18n.h:486
+msgid "Sunuwar"
+msgstr "Sunuwar"
+
+#: gucharmap/unicode-i18n.h:286
+msgid "Superscripts and Subscripts"
+msgstr "Üst və alt indekslər"
+
+#: gucharmap/unicode-i18n.h:287
+msgid "Supplemental Arrows-A"
+msgstr "Əlavə oxlar-A"
+
+#: gucharmap/unicode-i18n.h:288
+msgid "Supplemental Arrows-B"
+msgstr "Əlavə oxlar-B"
+
+#: gucharmap/unicode-i18n.h:289
+msgid "Supplemental Arrows-C"
+msgstr "Əlavə oxlar-C"
+
+#: gucharmap/unicode-i18n.h:290
+msgid "Supplemental Mathematical Operators"
+msgstr "Əlavə riyazi operatorlar"
+
+#: gucharmap/unicode-i18n.h:291
+msgid "Supplemental Punctuation"
+msgstr "Əlavə durğu işarələri"
+
+#: gucharmap/unicode-i18n.h:292
+msgid "Supplemental Symbols and Pictographs"
+msgstr "Əlavə simvollar və piktoqramlar"
+
+#: gucharmap/unicode-i18n.h:293
+msgid "Supplementary Private Use Area-A"
+msgstr "Əlavə xüsusi istifadə sahəsi-A"
+
+#: gucharmap/unicode-i18n.h:294
+msgid "Supplementary Private Use Area-B"
+msgstr "Əlavə xüsusi istifadə sahəsi-B"
+
+#: gucharmap/unicode-i18n.h:295
+msgid "Sutton SignWriting"
+msgstr "Sutton SignWriting"
+
+#: gucharmap/unicode-i18n.h:296 gucharmap/unicode-i18n.h:487
+msgid "Syloti Nagri"
+msgstr "Syloti Nagri"
+
+#: gucharmap/unicode-i18n.h:297
+msgid "Symbols and Pictographs Extended-A"
+msgstr "Simvollar və piktoqramlar Genişləndirilmiş-A"
+
+#: gucharmap/unicode-i18n.h:298
+msgid "Symbols for Legacy Computing"
+msgstr "Köhnə kompüter simvolları"
+
+#: gucharmap/unicode-i18n.h:299
+msgid "Symbols for Legacy Computing Supplement"
+msgstr "Köhnə kompüter simvolları əlavəsi"
+
+#: gucharmap/unicode-i18n.h:300 gucharmap/unicode-i18n.h:488
+msgid "Syriac"
+msgstr "Süryani"
+
+#: gucharmap/unicode-i18n.h:301
+msgid "Syriac Supplement"
+msgstr "Süryani əlavəsi"
+
+#: gucharmap/unicode-i18n.h:302 gucharmap/unicode-i18n.h:489
+msgid "Tagalog"
+msgstr "Taqaloq"
+
+#: gucharmap/unicode-i18n.h:303 gucharmap/unicode-i18n.h:490
+msgid "Tagbanwa"
+msgstr "Taqbanva"
+
+#: gucharmap/unicode-i18n.h:304
+msgid "Tags"
+msgstr "Teqlər"
+
+#: gucharmap/unicode-i18n.h:305 gucharmap/unicode-i18n.h:491
+msgid "Tai Le"
+msgstr "Tai Le"
+
+#: gucharmap/unicode-i18n.h:306 gucharmap/unicode-i18n.h:492
+msgid "Tai Tham"
+msgstr "Tai Tham"
+
+#: gucharmap/unicode-i18n.h:307 gucharmap/unicode-i18n.h:493
+msgid "Tai Viet"
+msgstr "Tai Viet"
+
+#: gucharmap/unicode-i18n.h:308
+msgid "Tai Xuan Jing Symbols"
+msgstr "Tay Syuan Szin simvolları"
+
+#: gucharmap/unicode-i18n.h:309 gucharmap/unicode-i18n.h:494
+msgid "Takri"
+msgstr "Takri"
+
+#: gucharmap/unicode-i18n.h:310 gucharmap/unicode-i18n.h:495
+msgid "Tamil"
+msgstr "Tamil"
+
+#: gucharmap/unicode-i18n.h:311
+msgid "Tamil Supplement"
+msgstr "Tamil əlavəsi"
+
+#: gucharmap/unicode-i18n.h:312 gucharmap/unicode-i18n.h:496
+msgid "Tangsa"
+msgstr "Tangsa"
+
+#: gucharmap/unicode-i18n.h:313 gucharmap/unicode-i18n.h:497
+msgid "Tangut"
+msgstr "Tanqut"
+
+#: gucharmap/unicode-i18n.h:314
+msgid "Tangut Components"
+msgstr "Tanqut komponentləri"
+
+#: gucharmap/unicode-i18n.h:315
+msgid "Tangut Supplement"
+msgstr "Tanqut əlavəsi"
+
+#: gucharmap/unicode-i18n.h:316 gucharmap/unicode-i18n.h:498
+msgid "Telugu"
+msgstr "Teluqu"
+
+#: gucharmap/unicode-i18n.h:317 gucharmap/unicode-i18n.h:499
+msgid "Thaana"
+msgstr "Tana"
+
+#: gucharmap/unicode-i18n.h:318 gucharmap/unicode-i18n.h:500
+msgid "Thai"
+msgstr "Tay"
+
+#: gucharmap/unicode-i18n.h:319 gucharmap/unicode-i18n.h:501
+msgid "Tibetan"
+msgstr "Tibet"
+
+#: gucharmap/unicode-i18n.h:320 gucharmap/unicode-i18n.h:502
+msgid "Tifinagh"
+msgstr "Tifinaq"
+
+#: gucharmap/unicode-i18n.h:321 gucharmap/unicode-i18n.h:503
+msgid "Tirhuta"
+msgstr "Tirhuta"
+
+#: gucharmap/unicode-i18n.h:322 gucharmap/unicode-i18n.h:504
+msgid "Todhri"
+msgstr "Todhri"
+
+#: gucharmap/unicode-i18n.h:323 gucharmap/unicode-i18n.h:505
+msgid "Toto"
+msgstr "Toto"
+
+#: gucharmap/unicode-i18n.h:324
+msgid "Transport and Map Symbols"
+msgstr "Nəqliyyat və xəritə simvolları"
+
+#: gucharmap/unicode-i18n.h:325
+msgid "Tulu-Tigalari"
+msgstr "Tulu-Tigalari"
+
+#: gucharmap/unicode-i18n.h:326 gucharmap/unicode-i18n.h:507
+msgid "Ugaritic"
+msgstr "Uqarit"
+
+#: gucharmap/unicode-i18n.h:327
+msgid "Unified Canadian Aboriginal Syllabics"
+msgstr "Vahid Kanada yerli heca yazısı"
+
+#: gucharmap/unicode-i18n.h:328
+msgid "Unified Canadian Aboriginal Syllabics Extended"
+msgstr "Vahid Kanada yerli heca yazısı Genişləndirilmiş"
+
+#: gucharmap/unicode-i18n.h:329
+msgid "Unified Canadian Aboriginal Syllabics Extended-A"
+msgstr "Vahid Kanada yerli heca yazısı Genişləndirilmiş-A"
+
+#: gucharmap/unicode-i18n.h:330 gucharmap/unicode-i18n.h:509
+msgid "Vai"
+msgstr "Vai"
+
+#: gucharmap/unicode-i18n.h:331
+msgid "Variation Selectors"
+msgstr "Variant seçiciləri"
+
+#: gucharmap/unicode-i18n.h:332
+msgid "Variation Selectors Supplement"
+msgstr "Variant seçiciləri əlavəsi"
+
+#: gucharmap/unicode-i18n.h:333
+msgid "Vedic Extensions"
+msgstr "Veda genişləndirmələri"
+
+#: gucharmap/unicode-i18n.h:334
+msgid "Vertical Forms"
+msgstr "Şaquli formalar"
+
+#: gucharmap/unicode-i18n.h:335 gucharmap/unicode-i18n.h:510
+msgid "Vithkuqi"
+msgstr "Vithkuqi"
+
+#: gucharmap/unicode-i18n.h:336 gucharmap/unicode-i18n.h:511
+msgid "Wancho"
+msgstr "Wancho"
+
+#: gucharmap/unicode-i18n.h:337 gucharmap/unicode-i18n.h:512
+msgid "Warang Citi"
+msgstr "Warang Citi"
+
+#: gucharmap/unicode-i18n.h:338 gucharmap/unicode-i18n.h:513
+msgid "Yezidi"
+msgstr "Yezidi"
+
+#: gucharmap/unicode-i18n.h:339
+msgid "Yi Radicals"
+msgstr "Yi radikalları"
+
+#: gucharmap/unicode-i18n.h:340
+msgid "Yi Syllables"
+msgstr "Yi hecaları"
+
+#: gucharmap/unicode-i18n.h:341
+msgid "Yijing Hexagram Symbols"
+msgstr "Yitszin heksaqram simvolları"
+
+#: gucharmap/unicode-i18n.h:342 gucharmap/unicode-i18n.h:515
+msgid "Zanabazar Square"
+msgstr "Zanabazar kvadratı"
+
+#: gucharmap/unicode-i18n.h:343
+msgid "Znamenny Musical Notation"
+msgstr "Znamenny musiqi notları"
+
+#: gucharmap/unicode-i18n.h:359
+msgid "Braille"
+msgstr "Brayl"
+
+#: gucharmap/unicode-i18n.h:362
+msgid "Canadian Aboriginal"
+msgstr "Kanada yerli yazısı"
+
+#: gucharmap/unicode-i18n.h:369
+msgid "Common"
+msgstr "Ümumi"
+
+#: gucharmap/unicode-i18n.h:372
+msgid "Cypriot"
+msgstr "Kipr"
+
+#: gucharmap/unicode-i18n.h:373
+msgid "Cypro Minoan"
+msgstr "Kipr-Minoy"
+
+#: gucharmap/unicode-i18n.h:389
+msgid "Greek"
+msgstr "Yunan"
+
+#: gucharmap/unicode-i18n.h:394
+msgid "Han"
+msgstr "Han"
+
+#: gucharmap/unicode-i18n.h:395
+msgid "Hangul"
+msgstr "Hangıl"
+
+#: gucharmap/unicode-i18n.h:402
+msgid "Inherited"
+msgstr "Miras alınmış"
+
+#: gucharmap/unicode-i18n.h:418
+msgid "Latin"
+msgstr "Latın"
+
+#: gucharmap/unicode-i18n.h:422
+msgid "Linear B"
+msgstr "Xətti B"
+
+#: gucharmap/unicode-i18n.h:470
+msgid "Phags Pa"
+msgstr "Phags Pa"
+
+#: gucharmap/unicode-i18n.h:480
+msgid "Signwriting"
+msgstr "Signwriting"
+
+#: gucharmap/unicode-i18n.h:506
+msgid "Tulu Tigalari"
+msgstr "Tulu Tigalari"
+
+#: gucharmap/unicode-i18n.h:514
+msgid "Yi"
+msgstr "Yi"
